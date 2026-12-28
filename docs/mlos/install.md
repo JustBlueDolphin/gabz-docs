@@ -44,13 +44,15 @@ resources/
     └── cfx-gabz-...            # Remaining MLOs
 ```
 
-## 3. Add load order & pool sizes to `server.cfg`
+## 3. Add load order to `server.cfg`
 
 Use the interactive [server.cfg Builder](./server-cfg) to pick only the MLOs you want and generate an exact, dependency-safe config (or download `gabz.cfg` and add `exec gabz.cfg` to `server.cfg`):
 
 ```ini
 # --- Top of server.cfg ---
 sv_enforceGameBuild 3258
+
+# Optional: only needed if you run many MLOs + other streamed assets (clothing/cars) or hit Pool Full crashes
 increase_pool_size "TxdStore" 50000
 
 # --- Core & shared dependencies (always first) ---

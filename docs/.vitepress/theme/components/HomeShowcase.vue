@@ -303,7 +303,7 @@ function copySpawnCode(code: string) {
           <h3 class="hs-track-title">Installing Gabz Vehicles</h3>
           <ol class="hs-track-steps">
             <li>Subscribe to <strong>Vehicles</strong> on Tebex &amp; drop all 6 <code>gb_*</code> folders into <code>resources/[gbveh]</code></li>
-            <li>Add <code>ensure gb_vehicles_audio</code> + <code>ensure [gbveh]</code> &amp; raise <code>FragmentStore</code> / <code>TxdStore</code></li>
+            <li>Add <code>ensure gb_vehicles_audio</code> + <code>ensure [gbveh]</code> to <code>server.cfg</code> (raise pools only if needed with other packs)</li>
             <li>Export dealership files for <strong>Qbox, ESX, QBCore, or vMenu</strong>, clear cache &amp; restart</li>
           </ol>
           <div class="hs-track-actions">

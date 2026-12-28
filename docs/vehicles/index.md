@@ -14,7 +14,7 @@ The **32** police, EMS, and fire vehicles (`gbpol…`, `gbems…`, `gbfirevoyage
 
 Follow these in order to get Gabz vehicles running on your server:
 
-1. **[How to Install & Update](./install)** — Keymaster download, `[gbveh]` folder layout, `gb_vehicles_audio` priority, and pool sizes
+1. **[How to Install & Update](./install)** — Keymaster download, `[gbveh]` folder layout, `gb_vehicles_audio` priority, and optional pool tips
 2. **[Framework Setup & Exporter](./dealership)** — scale prices for your economy and export files for Qbox, ESX Legacy, QBCore, vMenu, or JSON
 3. **[Visual Showroom & Spawn Codes](./spawn-codes)** — browse all 151 vehicle renders visually and 1-click copy spawn codes or `/car` commands
 4. **[Add-on Liveries](./liveries)** — paint and build custom `.yft` liveries for 97 Gabz cars with YFT Livery Maker

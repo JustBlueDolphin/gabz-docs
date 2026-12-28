@@ -51,20 +51,29 @@ resources/
 
 If you also own Gabz's separate **Emergency Vehicle Pack** (32 police, EMS, and fire units), place its folders alongside these in `[gbveh]` or a separate `[gbemergency]` folder.
 
-## 3. Add to `server.cfg` & raise vehicle pools
+## 3. Add to `server.cfg`
 
-Add the pool size increases near the **top** of `server.cfg` (to prevent `TxdStore` / `FragmentStore` crashes on join), and start `gb_vehicles_audio` **before** any other third-party vehicle or sound packs so Gabz cars claim audio bank slots first:
+Make sure `sv_enforceGameBuild` is at least `2545` (recommended `3258`), and start `gb_vehicles_audio` **before** any other third-party vehicle or sound packs so Gabz cars claim audio bank slots first:
 
 ```ini
-# --- Top of server.cfg (prevents Pool Full crashes) ---
+# --- Top of server.cfg ---
 sv_enforceGameBuild 3258
-increase_pool_size "TxdStore" 50000
-increase_pool_size "FragmentStore" 30000
 
 # --- Gabz Vehicle Pack ---
 ensure gb_vehicles_audio
 ensure [gbveh]
 ```
+
+::: info Optional: raising pool sizes (only if you stream other heavy assets)
+The Gabz Vehicle Pack by itself does **not** require custom pool increases. Only add these near the top of `server.cfg` if your server also streams other heavy assets (MLO packs, EUP/clothing, or additional vehicle packs) that fill up the default pools and trigger `TxdStore` or `FragmentStore Pool Full` crashes:
+
+```ini
+increase_pool_size "TxdStore" 50000
+increase_pool_size "FragmentStore" 30000
+```
+
+See the [Pool Size Calculator](/issues/pool-sizes) if a crash names a different pool.
+:::
 
 ::: tip Running other add-on car packs?
 GTA V / FiveM has a hardcoded add-on audio bank limit (~175–190 sounds) that cannot be raised with `increase_pool_size`. Starting `ensure gb_vehicles_audio` above other custom vehicle packs keeps Gabz engine sounds working first. See [No Engine Sound / Add-on Audio Limit](/issues/vehicles#no-engine-sound-wrong-engine-sound) for details.

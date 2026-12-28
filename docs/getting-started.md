@@ -53,11 +53,13 @@ resources/
 
 ### 2. Build one combined `server.cfg`
 
-When running **both** packs together, raise both `TxdStore` (textures) and `FragmentStore` (vehicles/props) at the top of `server.cfg`. You can generate this entire block automatically in the **[server.cfg Builder](/mlos/server-cfg)** (just toggle **Gabz Vehicle Pack** + **Full MLO + Vehicle Pools** on):
+Generate your MLO block automatically in the **[server.cfg Builder](/mlos/server-cfg)** (toggle **Gabz Vehicle Pack** on). If your server also streams additional clothing, MLOs, or third-party vehicle packs that fill up the default pools, include the optional `increase_pool_size` lines near the top:
 
 ```ini
-# --- 1. Game build & pool sizes (top of server.cfg) ---
+# --- 1. Top of server.cfg ---
 sv_enforceGameBuild 3258
+
+# Optional: uncomment/include if running full packs + other streamed assets or seeing Pool Full crashes
 increase_pool_size "TxdStore" 50000
 increase_pool_size "FragmentStore" 30000
 increase_pool_size "InteriorProxy" 450
