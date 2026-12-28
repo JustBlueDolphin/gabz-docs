@@ -263,67 +263,61 @@ function copySpawnCode(code: string) {
       </div>
     </section>
 
-    <!-- 2. Clear 3-Step Setup Flow -->
-    <section class="hs-section hs-flow-wrap" aria-label="How to get started in 3 steps">
+    <!-- 2. Clear Two-Track Setup Flow (Separate Subscriptions) -->
+    <section class="hs-section hs-flow-wrap" aria-label="Choose your subscription install path">
       <div class="hs-section-head">
         <div>
-          <div class="hs-eyebrow">GET STARTED IN MINUTES</div>
-          <h2 class="hs-heading">How to Install Gabz on Your Server</h2>
+          <div class="hs-eyebrow">TWO SEPARATE SUBSCRIPTIONS</div>
+          <h2 class="hs-heading">Pick Your Pack &amp; Follow Its Install Guide</h2>
         </div>
         <a :href="withBase('/getting-started')" class="hs-head-btn">
-          Open Full Install Guide →
+          Have Both? Combined Guide →
         </a>
       </div>
 
-      <div class="hs-steps-grid">
-        <div class="hs-step-card">
-          <div class="hs-step-top">
-            <span class="hs-step-num">01</span>
-            <span class="hs-step-tag">ACCESS</span>
+      <div class="hs-tracks-grid">
+        <!-- Track 1: Maps Subscription -->
+        <div class="hs-track-card hs-track-mlo">
+          <div class="hs-track-head">
+            <span class="hs-track-pill hs-track-pill-mint">MAPS SUBSCRIPTION</span>
+            <span class="hs-track-meta">70 MLO Resources · <code>cfx-gabz-*</code></span>
           </div>
-          <h3 class="hs-step-title">Subscribe &amp; Download</h3>
-          <p class="hs-step-desc">
-            Start with the <strong>Gabz Subscription</strong> on Tebex for instant Keymaster access to all 70 MLOs, plus grab the Vehicle Pack.
-          </p>
-          <div class="hs-step-links">
-            <a href="https://fivem.gabzv.com/category/subscription" target="_blank" rel="noopener" class="hs-step-link-primary">
-              Get Subscription ↗
-            </a>
-            <a :href="withBase('/getting-started')" class="hs-step-link">
-              Requirements →
-            </a>
-          </div>
-        </div>
-
-        <div class="hs-step-card">
-          <div class="hs-step-top">
-            <span class="hs-step-num">02</span>
-            <span class="hs-step-tag">MLOs</span>
-          </div>
-          <h3 class="hs-step-title">Install MLOs &amp; Build <code>server.cfg</code></h3>
-          <p class="hs-step-desc">
-            Drop <code>cfx-gabz-*</code> into <code>[gabzmaps]</code>, generate dependency-safe load order + pool sizes, and apply the Bob74 PDM fix.
-          </p>
-          <div class="hs-step-links">
-            <a :href="withBase('/mlos/install')" class="hs-step-link">MLO Install →</a>
-            <a :href="withBase('/mlos/server-cfg')" class="hs-step-link">server.cfg Builder →</a>
+          <h3 class="hs-track-title">Installing Gabz MLOs</h3>
+          <ol class="hs-track-steps">
+            <li>Subscribe to <strong>Maps</strong> on Tebex &amp; download from Keymaster into <code>resources/[gabzmaps]</code></li>
+            <li>Build dependency-safe load order &amp; <code>TxdStore</code> pool in the <strong>server.cfg Builder</strong></li>
+            <li>Apply the <strong>PDM / Bob74 IPL Fix</strong> (if used), optional <strong>Door Locks</strong>, clear cache &amp; restart</li>
+          </ol>
+          <div class="hs-track-actions">
+            <a :href="withBase('/mlos/install')" class="hs-track-btn-primary">MLO Install Guide →</a>
+            <a :href="withBase('/mlos/server-cfg')" class="hs-track-btn-alt">server.cfg Builder</a>
           </div>
         </div>
 
-        <div class="hs-step-card">
-          <div class="hs-step-top">
-            <span class="hs-step-num">03</span>
-            <span class="hs-step-tag">VEHICLES</span>
+        <!-- Track 2: Vehicles Subscription -->
+        <div class="hs-track-card hs-track-veh">
+          <div class="hs-track-head">
+            <span class="hs-track-pill hs-track-pill-amber">VEHICLES SUBSCRIPTION</span>
+            <span class="hs-track-meta">6 Resources (119 Cars) · <code>gb_*</code></span>
           </div>
-          <h3 class="hs-step-title">Install Vehicles &amp; Dealerships</h3>
-          <p class="hs-step-desc">
-            Drop all 6 <code>gb_*</code> folders into <code>[gbveh]</code>, export Qbox / ESX / QBCore / vMenu vehicle lists, clear cache, and restart.
-          </p>
-          <div class="hs-step-links">
-            <a :href="withBase('/vehicles/install')" class="hs-step-link">Vehicle Install →</a>
-            <a :href="withBase('/vehicles/dealership')" class="hs-step-link">Framework Exporter →</a>
+          <h3 class="hs-track-title">Installing Gabz Vehicles</h3>
+          <ol class="hs-track-steps">
+            <li>Subscribe to <strong>Vehicles</strong> on Tebex &amp; drop all 6 <code>gb_*</code> folders into <code>resources/[gbveh]</code></li>
+            <li>Add <code>ensure gb_vehicles_audio</code> + <code>ensure [gbveh]</code> &amp; raise <code>FragmentStore</code> / <code>TxdStore</code></li>
+            <li>Export dealership files for <strong>Qbox, ESX, QBCore, or vMenu</strong>, clear cache &amp; restart</li>
+          </ol>
+          <div class="hs-track-actions">
+            <a :href="withBase('/vehicles/install')" class="hs-track-btn-amber">Vehicle Install Guide →</a>
+            <a :href="withBase('/vehicles/dealership')" class="hs-track-btn-alt">Framework Exporter</a>
           </div>
         </div>
+      </div>
+
+      <div class="hs-both-bar">
+        <span><strong>Subscribed to both Maps &amp; Vehicles?</strong> Use our combined guide for shared pool sizes and one unified <code>server.cfg</code>.</span>
+        <a :href="withBase('/getting-started#installing-both-subscriptions')" class="hs-both-link">
+          Combined Install Order →
+        </a>
       </div>
     </section>
 
@@ -832,22 +826,22 @@ function copySpawnCode(code: string) {
 }
 
 /* ============================================================================
-   2. 3-Step Onboarding Flow
+   2. Two-Track Setup Flow (Separate Subscriptions)
    ============================================================================ */
 .hs-flow-wrap {
   margin-top: 34px;
 }
 
-.hs-steps-grid {
+.hs-tracks-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
-.hs-step-card {
+.hs-track-card {
   display: flex;
   flex-direction: column;
-  padding: 18px 20px;
+  padding: 20px 22px;
   border-radius: var(--gabz-radius-lg, 14px);
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-card-border);
@@ -855,49 +849,85 @@ function copySpawnCode(code: string) {
   transition: border-color 0.18s ease, transform 0.18s ease;
 }
 
-.hs-step-card:hover {
+.hs-track-mlo:hover {
   border-color: var(--gabz-mint-border);
   transform: translateY(-2px);
 }
 
-.hs-step-top {
+.hs-track-veh:hover {
+  border-color: var(--gabz-amber-border);
+  transform: translateY(-2px);
+}
+
+.hs-track-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  flex-wrap: wrap;
   margin-bottom: 10px;
 }
 
-.hs-step-num {
-  font-family: var(--vp-font-family-mono);
-  font-size: 13px;
-  font-weight: 800;
-  color: #06131c;
-  background: linear-gradient(135deg, #19f5b2 0%, #00d696 100%);
-  padding: 2px 9px;
-  border-radius: 7px;
-  font-variant-numeric: tabular-nums;
-}
-
-.hs-step-tag {
+.hs-track-pill {
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.08em;
+  padding: 2px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.hs-track-pill-mint {
+  color: var(--gabz-mint);
+  background: var(--gabz-mint-soft);
+  border: 1px solid var(--gabz-mint-border);
+}
+
+.hs-track-pill-amber {
+  color: var(--gabz-amber);
+  background: var(--gabz-amber-soft);
+  border: 1px solid var(--gabz-amber-border);
+}
+
+.hs-track-meta {
+  font-size: 11.5px;
   color: var(--vp-c-text-3);
 }
 
-.hs-step-title {
+.hs-track-title {
   margin: 0 !important;
   padding: 0 !important;
   border: none !important;
-  font-size: 16.5px;
+  font-size: 18px;
   font-weight: 800;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
   color: var(--vp-c-text-1);
 }
 
-.hs-step-title code,
-.hs-step-desc code {
+.hs-track-steps {
+  margin: 12px 0 18px !important;
+  padding-left: 18px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+  flex: 1;
+}
+
+.hs-track-steps li::marker {
+  color: var(--gabz-mint);
+  font-weight: 800;
+}
+
+.hs-track-veh .hs-track-steps li::marker {
+  color: var(--gabz-amber);
+}
+
+.hs-track-meta code,
+.hs-track-steps code,
+.hs-both-bar code {
   font-family: var(--vp-font-family-mono);
   font-size: 0.88em;
   padding: 1px 5px;
@@ -907,42 +937,87 @@ function copySpawnCode(code: string) {
   color: var(--vp-c-text-1);
 }
 
-.hs-step-desc {
-  margin: 7px 0 14px !important;
-  font-size: 13.5px;
-  line-height: 1.55;
-  color: var(--vp-c-text-2);
-  flex: 1;
-}
-
-.hs-step-links {
+.hs-track-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
 }
 
-.hs-step-link-primary {
-  font-size: 12.5px;
-  font-weight: 800;
-  padding: 4px 10px;
-  border-radius: 7px;
-  color: #06131c !important;
-  background: linear-gradient(135deg, #19f5b2 0%, #00d696 100%);
+.hs-track-btn-primary,
+.hs-track-btn-amber,
+.hs-track-btn-alt {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: var(--gabz-radius-sm, 8px);
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 0.14s ease, filter 0.14s ease, border-color 0.14s ease;
+  white-space: nowrap;
 }
 
-.hs-step-link {
-  font-size: 12.5px;
-  font-weight: 700;
+.hs-track-btn-primary {
+  color: #06131c !important;
+  background: linear-gradient(135deg, #19f5b2 0%, #00d696 100%);
+  font-weight: 800;
+}
+
+.hs-track-btn-amber {
+  color: #0b1120 !important;
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  font-weight: 800;
+}
+
+.hs-track-btn-primary:hover,
+.hs-track-btn-amber:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.hs-track-btn-alt {
+  color: var(--vp-c-text-1) !important;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-border);
+}
+
+.hs-track-btn-alt:hover {
+  border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1) !important;
 }
 
-.hs-step-link:hover {
+.hs-both-bar {
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: var(--gabz-radius-md, 10px);
+  background: var(--gabz-card-bg);
+  border: 1px solid var(--gabz-card-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+
+.hs-both-bar strong {
+  color: var(--vp-c-text-1);
+}
+
+.hs-both-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--vp-c-brand-1) !important;
+  white-space: nowrap;
+}
+
+.hs-both-link:hover {
   opacity: 0.85;
 }
 
-@media (max-width: 900px) {
-  .hs-steps-grid {
+@media (max-width: 860px) {
+  .hs-tracks-grid {
     grid-template-columns: 1fr;
   }
 }

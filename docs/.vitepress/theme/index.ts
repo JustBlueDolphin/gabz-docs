@@ -10,6 +10,7 @@ import VehicleGallery from './components/VehicleGallery.vue'
 import DealershipGenerator from './components/DealershipGenerator.vue'
 import IssueFinder from './components/IssueFinder.vue'
 import HomeShowcase from './components/HomeShowcase.vue'
+import InstallPathPicker from './components/InstallPathPicker.vue'
 import './custom.css'
 
 export default {
@@ -26,5 +27,6 @@ export default {
     app.component('DealershipGenerator', DealershipGenerator)
     app.component('IssueFinder', IssueFinder)
     app.component('HomeShowcase', HomeShowcase)
+    app.component('InstallPathPicker', InstallPathPicker)
   }
 }

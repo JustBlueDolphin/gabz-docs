@@ -30,14 +30,14 @@ function copyConnect() {
         <img :src="withBase('/images/gabz-icon.png')" alt="Gabz logo" class="gb-banner-logo" />
         <div class="gb-banner-titles">
           <div class="gb-banner-eyebrow">
-            <span class="gb-badge-mint">SUBSCRIPTION FIRST</span>
+            <span class="gb-badge-mint">TWO SEPARATE SUBS</span>
             <span>Official Gabz Tebex Store</span>
           </div>
-          <h3>Start with the Gabz Subscription</h3>
+          <h3>Gabz Maps &amp; Vehicles Subscriptions</h3>
         </div>
       </div>
       <p>
-        Get instant Cfx.re Keymaster access to all <strong>70 MLO resources</strong>, monthly updates, and browse Gabz's lore-friendly <strong>vehicle packs</strong> directly on Tebex.
+        Gabz offers <strong>separate Tebex subscriptions</strong> for <strong>Maps (70 MLOs)</strong> and <strong>Vehicles (119+ cars)</strong>—subscribe to either or both for instant Cfx.re Keymaster delivery and updates.
       </p>
       <div class="gb-banner-actions">
         <a

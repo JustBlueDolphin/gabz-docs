@@ -7,6 +7,10 @@ description: First-time installation, folder structure, safe updating, and quick
 
 Install all **70 Gabz MLO resources** cleanly with the right folder layout, load order, pool sizes, and IPL conflict fixes.
 
+::: info Separate subscription from Vehicles
+This guide is for the **Gabz Maps / MLOs Subscription** (`cfx-gabz-*`). Installing the **Vehicles Subscription** instead? Go to **[How to Install Gabz Vehicles](/vehicles/install)** — or see **[Installing Both Subscriptions](/getting-started#installing-both-subscriptions)**.
+:::
+
 ## Requirements
 
 | What | Minimum | Recommended |

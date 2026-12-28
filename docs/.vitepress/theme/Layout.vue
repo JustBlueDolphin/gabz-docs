@@ -30,12 +30,12 @@ function copyShowcase() {
             class="gb-sidebar-logo"
           />
           <div>
-            <div class="gb-sidebar-pill">SUBSCRIPTION</div>
-            <div class="gb-sidebar-title">Gabz All-Access</div>
+            <div class="gb-sidebar-pill">SUBSCRIPTIONS</div>
+            <div class="gb-sidebar-title">Gabz Maps &amp; Vehicles</div>
           </div>
         </div>
         <p class="gb-sidebar-desc">
-          Instant Keymaster access to all 70 MLOs, updates &amp; vehicle packs on Tebex.
+          Separate Tebex subscriptions for 70 MLOs and 119+ Vehicles, delivered via Keymaster.
         </p>
         <a
           class="gb-sidebar-cta"
@@ -121,6 +121,7 @@ function copyShowcase() {
   padding: 1px 7px;
   border-radius: 999px;
   margin-bottom: 2px;
+  white-space: nowrap;
 }
 
 .gb-sidebar-title {

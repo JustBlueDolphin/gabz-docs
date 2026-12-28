@@ -7,6 +7,10 @@ description: Step-by-step installation, framework setup, safe updating, and trou
 
 Install all **6 customer vehicle resources** (119 lore-friendly cars, custom engine audio, and Gabz wheels) cleanly on your FiveM server.
 
+::: info Separate subscription from Maps (MLOs)
+This guide is for the **Gabz Vehicles Subscription** (`gb_*`), which is separate from the Maps subscription—you do **not** need `cfx-gabz-mapdata`, `bob74_ipl` edits, or door locks for vehicles. Installing Maps too? See **[How to Install Gabz MLOs](/mlos/install)** or **[Installing Both Subscriptions](/getting-started#installing-both-subscriptions)**.
+:::
+
 ## Requirements
 
 | What | Minimum | Recommended |
