@@ -19,6 +19,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -41,6 +49,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -63,6 +79,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -85,6 +109,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -107,6 +139,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -129,6 +169,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -151,6 +199,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -173,6 +229,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -195,6 +259,14 @@
         "label": "Door Locks (247.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -217,6 +289,14 @@
         "label": "Door Locks (altruist.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 8,
+    "doorlockFile": "altruist.lua",
+    "defaultJobs": [
+      "altruist"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -239,6 +319,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -261,6 +349,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -283,6 +379,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -305,6 +409,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -327,6 +439,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -349,6 +469,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -371,6 +499,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -393,6 +529,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -415,6 +559,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -437,6 +589,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -459,6 +619,14 @@
         "label": "Door Locks (ammunation.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -481,6 +649,14 @@
         "label": "Door Locks (arcade.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 5,
+    "doorlockFile": "arcade.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -503,6 +679,14 @@
         "label": "Door Locks (upnatom.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 17,
+    "doorlockFile": "upnatom.lua",
+    "defaultJobs": [
+      "upnatom"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -525,6 +709,14 @@
         "label": "Door Locks (aztecas.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "aztecas.lua",
+    "defaultJobs": [
+      "aztecas"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -547,6 +739,14 @@
         "label": "Door Locks (bahama.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 8,
+    "doorlockFile": "bahama.lua",
+    "defaultJobs": [
+      "bahama"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -569,6 +769,14 @@
         "label": "Door Locks (ballas.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "ballas.lua",
+    "defaultJobs": [
+      "ballas"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -591,6 +799,14 @@
         "label": "Door Locks (barber.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "barber.lua",
+    "defaultJobs": [
+      "barber"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -613,6 +829,14 @@
         "label": "Door Locks (barber.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "barber.lua",
+    "defaultJobs": [
+      "barber"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -635,6 +859,14 @@
         "label": "Door Locks (barber.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "barber.lua",
+    "defaultJobs": [
+      "barber"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -657,6 +889,14 @@
         "label": "Door Locks (barber.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "barber.lua",
+    "defaultJobs": [
+      "barber"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -679,6 +919,14 @@
         "label": "Door Locks (barber.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "barber.lua",
+    "defaultJobs": [
+      "barber"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -701,6 +949,14 @@
         "label": "Door Locks (barber.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "barber.lua",
+    "defaultJobs": [
+      "barber"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -723,6 +979,14 @@
         "label": "Door Locks (beanmachine.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 3,
+    "doorlockFile": "beanmachine.lua",
+    "defaultJobs": [
+      "beanmachine"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -745,6 +1009,14 @@
         "label": "Door Locks (bennys.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 7,
+    "doorlockFile": "bennys.lua",
+    "defaultJobs": [
+      "bennys"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -767,6 +1039,14 @@
         "label": "Door Locks (binco.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -789,6 +1069,14 @@
         "label": "Door Locks (binco.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -811,6 +1099,14 @@
         "label": "Door Locks (binco.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -833,6 +1129,14 @@
         "label": "Door Locks (binco.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -855,6 +1159,14 @@
         "label": "Door Locks (binco.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -877,6 +1189,14 @@
         "label": "Door Locks (binco.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -899,6 +1219,14 @@
         "label": "Door Locks (binco.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -921,6 +1249,14 @@
         "label": "Door Locks (bobcat.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 7,
+    "doorlockFile": "bobcat.lua",
+    "defaultJobs": [
+      "bobcat"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -943,6 +1279,14 @@
         "label": "Door Locks (bowling.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 5,
+    "doorlockFile": "bowling.lua",
+    "defaultJobs": [
+      "bowling"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -965,6 +1309,14 @@
         "label": "Door Locks (burgershot.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 16,
+    "doorlockFile": "burgershot.lua",
+    "defaultJobs": [
+      "burgershot"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -987,6 +1339,12 @@
         "label": "Door Locks (carmeet.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 1,
+    "doorlockFile": "carmeet.lua",
+    "defaultJobs": [],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1009,6 +1367,14 @@
         "label": "Door Locks (casino.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "casino.lua",
+    "defaultJobs": [
+      "casino"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1031,6 +1397,14 @@
         "label": "Door Locks (catcafe.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 13,
+    "doorlockFile": "catcafe.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1057,6 +1431,15 @@
         "label": "Requires pdprops",
         "href": "/mlos/server-cfg"
       }
+    ],
+    "doors": 24,
+    "doorlockFile": "davispd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
     ]
   },
   {
@@ -1079,6 +1462,14 @@
         "label": "Door Locks (diner.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 2,
+    "doorlockFile": "diner.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1101,6 +1492,14 @@
         "label": "Door Locks (esbltd.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 1,
+    "doorlockFile": "esbltd.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1123,6 +1522,14 @@
         "label": "Door Locks (families.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "families.lua",
+    "defaultJobs": [
+      "families"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1145,6 +1552,14 @@
         "label": "Door Locks (firedept.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 30,
+    "doorlockFile": "firedept.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1167,6 +1582,14 @@
         "label": "Door Locks (fleeca.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 36,
+    "doorlockFile": "fleeca.lua",
+    "defaultJobs": [
+      "fleeca"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1189,6 +1612,14 @@
         "label": "Door Locks (fleeca.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 36,
+    "doorlockFile": "fleeca.lua",
+    "defaultJobs": [
+      "fleeca"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1211,6 +1642,14 @@
         "label": "Door Locks (fleeca.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 36,
+    "doorlockFile": "fleeca.lua",
+    "defaultJobs": [
+      "fleeca"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1233,6 +1672,14 @@
         "label": "Door Locks (fleeca.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 36,
+    "doorlockFile": "fleeca.lua",
+    "defaultJobs": [
+      "fleeca"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1255,6 +1702,14 @@
         "label": "Door Locks (fleeca.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 36,
+    "doorlockFile": "fleeca.lua",
+    "defaultJobs": [
+      "fleeca"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1277,6 +1732,14 @@
         "label": "Door Locks (fleeca.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 36,
+    "doorlockFile": "fleeca.lua",
+    "defaultJobs": [
+      "fleeca"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1299,6 +1762,14 @@
         "label": "Door Locks (harmony.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 3,
+    "doorlockFile": "harmony.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1321,6 +1792,12 @@
         "label": "Door Locks (haters.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 3,
+    "doorlockFile": "haters.lua",
+    "defaultJobs": [],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1343,6 +1820,14 @@
         "label": "Door Locks (hayes.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 5,
+    "doorlockFile": "hayes.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1365,6 +1850,14 @@
         "label": "Door Locks (hornys.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 15,
+    "doorlockFile": "hornys.lua",
+    "defaultJobs": [
+      "hornys"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1387,6 +1880,14 @@
         "label": "Door Locks (import.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 3,
+    "doorlockFile": "import.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1409,6 +1910,14 @@
         "label": "Door Locks (impound.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "impound.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1431,6 +1940,14 @@
         "label": "Door Locks (koi.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 11,
+    "doorlockFile": "koi.lua",
+    "defaultJobs": [
+      "koi"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1457,6 +1974,15 @@
         "label": "Requires pdprops",
         "href": "/mlos/server-cfg"
       }
+    ],
+    "doors": 21,
+    "doorlockFile": "lamesapd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
     ]
   },
   {
@@ -1479,6 +2005,14 @@
         "label": "Door Locks (lost.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "lost.lua",
+    "defaultJobs": [
+      "lost"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1501,6 +2035,14 @@
         "label": "Door Locks (lostsc.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 3,
+    "doorlockFile": "lostsc.lua",
+    "defaultJobs": [
+      "lost"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1523,6 +2065,14 @@
         "label": "Door Locks (lscustoms.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 1,
+    "doorlockFile": "lscustoms.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1545,6 +2095,14 @@
         "label": "Door Locks (marabunta.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "marabunta.lua",
+    "defaultJobs": [
+      "marabunta"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1567,6 +2125,14 @@
         "label": "Door Locks (mazebank_arena.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 66,
+    "doorlockFile": "mazebank_arena.lua",
+    "defaultJobs": [
+      "mba"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1589,6 +2155,12 @@
         "label": "Door Locks (mirrorpark1.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 9,
+    "doorlockFile": "mirrorpark1.lua",
+    "defaultJobs": [],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1611,6 +2183,12 @@
         "label": "Door Locks (mirrorpark2.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "mirrorpark2.lua",
+    "defaultJobs": [],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1633,6 +2211,15 @@
         "label": "Door Locks (mrpd.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 31,
+    "doorlockFile": "mrpd.lua",
+    "defaultJobs": [
+      "offpolice",
+      "police"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1659,6 +2246,16 @@
         "label": "server.cfg Order",
         "href": "/mlos/server-cfg"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "ottos.lua",
+    "defaultJobs": [
+      "ottos"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-247",
+      "cfx-gabz-pizzeria"
     ]
   },
   {
@@ -1685,6 +2282,15 @@
         "label": "Requires pdprops",
         "href": "/mlos/server-cfg"
       }
+    ],
+    "doors": 36,
+    "doorlockFile": "pacificbank.lua",
+    "defaultJobs": [
+      "bank"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
     ]
   },
   {
@@ -1707,6 +2313,14 @@
         "label": "Door Locks (paletobank.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 10,
+    "doorlockFile": "paletobank.lua",
+    "defaultJobs": [
+      "bank"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1729,6 +2343,14 @@
         "label": "Door Locks (paletocamp.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "paletocamp.lua",
+    "defaultJobs": [
+      "paleto"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1751,6 +2373,14 @@
         "label": "Door Locks (paletoliquor.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 2,
+    "doorlockFile": "paletoliquor.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1777,6 +2407,15 @@
         "label": "Requires pdprops",
         "href": "/mlos/server-cfg"
       }
+    ],
+    "doors": 27,
+    "doorlockFile": "paletopd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
     ]
   },
   {
@@ -1799,6 +2438,14 @@
         "label": "Door Locks (parkranger.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 7,
+    "doorlockFile": "parkranger.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1825,6 +2472,14 @@
         "label": "PDM / Bob74 IPL Fix",
         "href": "/mlos/pdm-bob74-fix"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "pdm.lua",
+    "defaultJobs": [
+      "cardealer"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1847,6 +2502,14 @@
         "label": "Door Locks (pearls.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 12,
+    "doorlockFile": "pearls.lua",
+    "defaultJobs": [
+      "pearls"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1869,6 +2532,14 @@
         "label": "Door Locks (pillbox.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 25,
+    "doorlockFile": "pillbox.lua",
+    "defaultJobs": [
+      "ambulance"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1891,6 +2562,12 @@
         "label": "Door Locks (pinkcage.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "pinkcage.lua",
+    "defaultJobs": [],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1913,6 +2590,14 @@
         "label": "Door Locks (pizzeria.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 14,
+    "doorlockFile": "pizzeria.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1935,6 +2620,14 @@
         "label": "Door Locks (ponsonbys.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "ponsonbys.lua",
+    "defaultJobs": [
+      "ponsonbys"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1957,6 +2650,14 @@
         "label": "Door Locks (ponsonbys.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "ponsonbys.lua",
+    "defaultJobs": [
+      "ponsonbys"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -1979,6 +2680,14 @@
         "label": "Door Locks (ponsonbys.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "ponsonbys.lua",
+    "defaultJobs": [
+      "ponsonbys"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2001,6 +2710,14 @@
         "label": "Door Locks (prison.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 54,
+    "doorlockFile": "prison.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2023,6 +2740,14 @@
         "label": "Door Locks (records.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 19,
+    "doorlockFile": "records.lua",
+    "defaultJobs": [
+      "records"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2049,6 +2774,15 @@
         "label": "Requires pdprops",
         "href": "/mlos/server-cfg"
       }
+    ],
+    "doors": 21,
+    "doorlockFile": "sandypd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
     ]
   },
   {
@@ -2071,6 +2805,14 @@
         "label": "Door Locks (studio.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "studio.lua",
+    "defaultJobs": [
+      "studio"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2093,6 +2835,14 @@
         "label": "Door Locks (suburban.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "suburban.lua",
+    "defaultJobs": [
+      "suburban"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2115,6 +2865,14 @@
         "label": "Door Locks (suburban.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "suburban.lua",
+    "defaultJobs": [
+      "suburban"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2137,6 +2895,14 @@
         "label": "Door Locks (suburban.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "suburban.lua",
+    "defaultJobs": [
+      "suburban"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2159,6 +2925,14 @@
         "label": "Door Locks (suburban.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "suburban.lua",
+    "defaultJobs": [
+      "suburban"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2181,6 +2955,14 @@
         "label": "Door Locks (tattoo.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 12,
+    "doorlockFile": "tattoo.lua",
+    "defaultJobs": [
+      "tattoo"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2203,6 +2985,14 @@
         "label": "Door Locks (tattoo.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 12,
+    "doorlockFile": "tattoo.lua",
+    "defaultJobs": [
+      "tattoo"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2225,6 +3015,14 @@
         "label": "Door Locks (tattoo.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 12,
+    "doorlockFile": "tattoo.lua",
+    "defaultJobs": [
+      "tattoo"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2247,6 +3045,14 @@
         "label": "Door Locks (tattoo.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 12,
+    "doorlockFile": "tattoo.lua",
+    "defaultJobs": [
+      "tattoo"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2269,6 +3075,14 @@
         "label": "Door Locks (tattoo.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 12,
+    "doorlockFile": "tattoo.lua",
+    "defaultJobs": [
+      "tattoo"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2291,6 +3105,14 @@
         "label": "Door Locks (tattoo.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 12,
+    "doorlockFile": "tattoo.lua",
+    "defaultJobs": [
+      "tattoo"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2317,6 +3139,15 @@
         "label": "Requires pdprops",
         "href": "/mlos/server-cfg"
       }
+    ],
+    "doors": 26,
+    "doorlockFile": "townhall.lua",
+    "defaultJobs": [
+      "townhall"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
     ]
   },
   {
@@ -2339,6 +3170,14 @@
         "label": "Door Locks (triads.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 9,
+    "doorlockFile": "triads.lua",
+    "defaultJobs": [
+      "triads"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2361,6 +3200,14 @@
         "label": "Door Locks (tunershop.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "tunershop.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2383,6 +3230,14 @@
         "label": "Door Locks (vagos.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "vagos.lua",
+    "defaultJobs": [
+      "vagos"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2401,6 +3256,12 @@
         "label": "All MLOs",
         "href": "/mlos/list"
       }
+    ],
+    "doors": 0,
+    "doorlockFile": "",
+    "defaultJobs": [],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2423,6 +3284,14 @@
         "label": "Door Locks (vu.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 6,
+    "doorlockFile": "vu.lua",
+    "defaultJobs": [
+      "unicorn"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2445,6 +3314,14 @@
         "label": "Door Locks (weedcamp.lua)",
         "href": "/mlos/doorlocks"
       }
+    ],
+    "doors": 4,
+    "doorlockFile": "weedcamp.lua",
+    "defaultJobs": [
+      "weed"
+    ],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   },
   {
@@ -2463,6 +3340,12 @@
         "label": "All MLOs",
         "href": "/mlos/list"
       }
+    ],
+    "doors": 0,
+    "doorlockFile": "",
+    "defaultJobs": [],
+    "requires": [
+      "cfx-gabz-mapdata"
     ]
   }
 ]

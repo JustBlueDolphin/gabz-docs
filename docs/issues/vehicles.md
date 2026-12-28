@@ -1,5 +1,6 @@
 ---
 outline: [2, 3]
+description: Fix Gabz FiveM vehicle issues including cars not spawning, missing engine sounds, missing wheels, NULL names, and modkit ID conflicts.
 ---
 
 # Vehicle Issues

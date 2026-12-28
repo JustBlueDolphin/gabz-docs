@@ -1,5 +1,6 @@
 ---
 outline: [2, 3]
+description: All 66 preset Gabz door lock configs (817 doors) with default job names and setup guides for nui_doorlock and ox_doorlock.
 ---
 
 # Door Locks

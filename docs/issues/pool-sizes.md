@@ -1,6 +1,17 @@
-# Pool Sizes
+---
+aside: false
+description: Interactive FiveM increase_pool_size calculator and official maximum reference for Gabz MLO and vehicle servers.
+---
 
-Every pool FiveM lets you raise with `increase_pool_size`, and the **maximum** for each. Values above the max are ignored. The server prints a warning, and the crash keeps happening.
+# Pool Size Calculator & Reference
+
+Every pool FiveM lets you raise with `increase_pool_size`, along with an interactive generator clamped to FiveM's official maximums. Values above the max are ignored with a server warning and the crash keeps happening.
+
+## Interactive `server.cfg` Pool Generator
+
+<PoolCalculator />
+
+## Official FiveM Pool Maximums
 
 ```ini
 increase_pool_size "<PoolName>" <amount>
@@ -33,32 +44,11 @@ increase_pool_size "<PoolName>" <amount>
 | `StaticBounds` | **5000** | Static collisions (`.ybn`) |
 | `TxdStore` | **50000** | Texture dictionaries (`.ytd`) |
 
-*Limits from the [official FiveM docs](https://docs.fivem.net/docs/server-manual/server-commands/#increase_pool_size-poolname-increase), last updated November 2026. Cfx.re can change them at any time. The server log tells you if a value is rejected.*
-
-## Recommended for a Gabz server
-
-A starting point for a server running the full Gabz map pack plus a big vehicle pack. Put it at the **top** of `server.cfg`:
-
-```ini
-# --- Pool sizes (stop "Pool Full" crashes) ---
-increase_pool_size "TxdStore" 50000
-increase_pool_size "FragmentStore" 30000
-increase_pool_size "InteriorProxy" 450
-increase_pool_size "StaticBounds" 5000
-increase_pool_size "OcclusionInteriorInfo" 20
-increase_pool_size "OcclusionPathNode" 5000
-increase_pool_size "OcclusionPortalEntity" 750
-increase_pool_size "OcclusionPortalInfo" 750
-increase_pool_size "PortalInst" 225
-```
-
-::: tip Only raise what you need
-Bigger pools use more memory on players' PCs. Start with the pool your crash names, and add others only if they crash too.
-:::
+*Limits from the [official FiveM docs](https://docs.fivem.net/docs/server-manual/server-commands/#increase_pool_size-poolname-increase). Cfx.re can change them at any time—the FXServer console tells you if a value is rejected.*
 
 ## Good to know
 
-- **Startup only.** Pool sizes are read when the server starts. Restart the server after you change them.
-- **Players restart once.** The first time someone joins with different pool sizes, their game restarts. That's normal.
-- **Pool Monitor.** In-game, <kbd>F8</kbd> → **Tools → Streaming → Pool Monitor** shows each pool's size.
-- **Don't use `set moo 31337` on a live server.** It skips the limits for local testing only. Cfx.re doesn't support it in production.
+- **Startup only.** Pool sizes are read when the server starts. Put them near the top of `server.cfg` above your `ensure` lines and do a full restart.
+- **Players restart once.** The first time someone joins a server with custom pool sizes, their FiveM client restarts once automatically.
+- **Pool Monitor.** In-game, press <kbd>F8</kbd> → **Tools → Streaming → Pool Monitor** to inspect live usage per pool.
+- **Don't use `set moo 31337` on a live server.** It bypasses limits for local testing only and isn't supported in production.

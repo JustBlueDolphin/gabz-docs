@@ -1,19 +1,27 @@
+---
+description: Complete guide to the Gabz FiveM vehicle pack — 119 customer cars + 32 emergency vehicles, audio & wheel resources, framework exports, and add-on liveries.
+---
+
 # Vehicles
 
-The **Gabz vehicle pack**: **119** lore-friendly cars across 14 categories, all with the `gb` spawn code prefix.
+<ShowcaseBanner compact />
 
-::: info Emergency vehicles are a separate pack
-The 32 police, EMS and fire vehicles (`gbpol…`, `gbems…`, `gbfirevoyager`) aren't in this pack, even though `vehicle_spawn_names.txt` lists them.
+The **Gabz vehicle pack** includes **119** lore-friendly cars across 14 classes, all using the `gb` spawn code prefix, complete with custom engine audio (`gb_vehicles_audio`), custom rims (`gb_wheels`), and **97** livery-ready models.
+
+::: info Emergency vehicles are a separate Gabz pack
+The **32** police, EMS, and fire vehicles (`gbpol…`, `gbems…`, `gbfirevoyager`) belong to Gabz's separate emergency pack, even though `vehicle_spawn_names.txt` lists them. Browse both in the [Visual Showroom & Spawn Codes](./spawn-codes).
 :::
 
-- [Spawn Codes](./spawn-codes) – full list with brands, categories and prices
-- [Framework Setup](./dealership) – ready-made files for Qbox, ESX, QBCore and vMenu
-- [Add-on Liveries](./liveries) – make your own liveries with YFT Livery Maker
-- [Vehicle Issues](/issues/vehicles) – no sound, missing wheels, mod shop problems
+## Tools & Guides
+
+- **[Visual Showroom & Spawn Codes](./spawn-codes)** — browse all 151 vehicle renders visually, filter by class or livery support, and 1-click copy spawn codes or `/car` commands
+- **[Framework Setup & Exporter](./dealership)** — customize economy pricing and export ready-to-import files for Qbox, ESX Legacy, QBCore, vMenu, or JSON
+- **[Add-on Liveries](./liveries)** — paint and build custom `.yft` liveries for 97 Gabz cars with YFT Livery Maker
+- **[Vehicle Issues](/issues/vehicles)** — fix missing sound, missing wheels, `NULL` names, and modkit ID conflicts
 
 ## What's in the pack
 
-The pack comes as **6 resources**:
+The customer vehicle pack ships as **6 resources**:
 
 | Resource | What it holds |
 | --- | --- |
@@ -22,7 +30,7 @@ The pack comes as **6 resources**:
 | `gb_vehicles_n_to_z` | Cars N–Z (part 1) |
 | `gb_vehicles_n_to_z2` | Cars N–Z (part 2) |
 | `gb_vehicles_audio` | **Engine sounds** for every car |
-| `gb_wheels` | The Gabz wheels pack, for the mod shop wheel menu |
+| `gb_wheels` | The Gabz wheels pack for the mod shop wheel menu |
 
 Each car resource also includes:
 
@@ -31,21 +39,21 @@ Each car resource also includes:
 
 ## Install
 
-1. Purchase the pack from the [Gabz Tebex store](https://gabzv.com) and download it from [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants).
-2. Put all 6 folders in one category folder, e.g. `resources/[gbveh]`.
+1. Get the pack from the [Gabz Tebex Store](https://fivem.gabzv.com/) (or [Gabz Subscription](https://fivem.gabzv.com/category/subscription)) and download it from [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants).
+2. Drop all 6 folders into one category folder, e.g. `resources/[gbveh]`.
 3. Add it to `server.cfg`:
 
    ```ini
    ensure [gbveh]
    ```
 
-4. Add the cars to your framework so players can buy and own them (see [Framework Setup](./dealership)).
-5. Restart the server.
+4. Add the cars to your framework so players can buy and store them (see [Framework Setup & Exporter](./dealership)).
+5. Raise `FragmentStore` / `TxdStore` pools if needed (see [Pool Size Calculator](/issues/pool-sizes)) and do a **full server restart**.
 
-::: warning Keep all 6
-`gb_vehicles_audio` and `gb_wheels` aren't optional extras. Without them, cars use the wrong engine sounds and Gabz wheels are missing from the mod shop.
+::: warning Keep all 6 resources running
+`gb_vehicles_audio` and `gb_wheels` aren't optional extras. Without them, cars fall back to wrong/silent engine sounds and Gabz rims disappear from the mod shop.
 :::
 
-::: tip Traffic
-Want Gabz cars in AI traffic? Use [Gabz-Traffic](https://github.com/JustBlueDolphin/Gabz-Traffic). It replaces `popgroups.ymt` so the pack spawns in the world.
+::: tip AI Traffic
+Want Gabz cars driving around in AI traffic? Use [Gabz-Traffic](https://github.com/JustBlueDolphin/Gabz-Traffic), which updates `popgroups.ymt` so the pack spawns naturally across Los Santos.
 :::

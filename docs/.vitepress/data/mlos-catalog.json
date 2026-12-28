@@ -1,0 +1,1319 @@
+[
+  {
+    "resource": "cfx-gabz-247",
+    "name": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": true,
+    "bob74Conflict": false,
+    "pinCount": 9,
+    "doors": 24,
+    "doorlockFile": "247.lua",
+    "defaultJobs": [
+      "247"
+    ],
+    "notes": "Required by `cfx-gabz-ottos`"
+  },
+  {
+    "resource": "cfx-gabz-altruists",
+    "name": "Altruists",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 8,
+    "doorlockFile": "altruist.lua",
+    "defaultJobs": [
+      "altruist"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 11,
+    "doors": 28,
+    "doorlockFile": "ammunation.lua",
+    "defaultJobs": [
+      "Ammunation"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-arcade",
+    "name": "Arcade",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 5,
+    "doorlockFile": "arcade.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-atom",
+    "name": "Up n Atom",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 17,
+    "doorlockFile": "upnatom.lua",
+    "defaultJobs": [
+      "upnatom"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-aztecas",
+    "name": "Aztecas",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "aztecas.lua",
+    "defaultJobs": [
+      "aztecas"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-bahama",
+    "name": "Bahama Mamas",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": true,
+    "pinCount": 1,
+    "doors": 8,
+    "doorlockFile": "bahama.lua",
+    "defaultJobs": [
+      "bahama"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-ballas",
+    "name": "Ballas",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "ballas.lua",
+    "defaultJobs": [
+      "ballas"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-barber",
+    "name": "Barber",
+    "version": "1.0.3",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 6,
+    "doors": 6,
+    "doorlockFile": "barber.lua",
+    "defaultJobs": [
+      "barber"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-beanmachine",
+    "name": "Bean Machine",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 3,
+    "doorlockFile": "beanmachine.lua",
+    "defaultJobs": [
+      "beanmachine"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-bennys",
+    "name": "Bennys",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 7,
+    "doorlockFile": "bennys.lua",
+    "defaultJobs": [
+      "bennys"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-binco",
+    "name": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 7,
+    "doors": 14,
+    "doorlockFile": "binco.lua",
+    "defaultJobs": [
+      "binco"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-bobcat",
+    "name": "Bobcat",
+    "version": "1.0.2",
+    "category": "Banks & Heists",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 7,
+    "doorlockFile": "bobcat.lua",
+    "defaultJobs": [
+      "bobcat"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-bowling",
+    "name": "Bowling",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 5,
+    "doorlockFile": "bowling.lua",
+    "defaultJobs": [
+      "bowling"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-burgershot",
+    "name": "Burgershot",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 16,
+    "doorlockFile": "burgershot.lua",
+    "defaultJobs": [
+      "burgershot"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-carmeet",
+    "name": "Tuner Car Meet",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 1,
+    "doorlockFile": "carmeet.lua",
+    "defaultJobs": [],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-casino",
+    "name": "Casino",
+    "version": "1.0.0",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "casino.lua",
+    "defaultJobs": [
+      "casino"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-catcafe",
+    "name": "CatCafe",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 13,
+    "doorlockFile": "catcafe.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-davispd",
+    "name": "Davis PD",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 24,
+    "doorlockFile": "davispd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "notes": "Needs `cfx-gabz-pdprops`"
+  },
+  {
+    "resource": "cfx-gabz-diner",
+    "name": "Diner",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 2,
+    "doorlockFile": "diner.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-esbltd",
+    "name": "ESB Ltd",
+    "version": "1.0.0",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 1,
+    "doorlockFile": "esbltd.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-families",
+    "name": "Families",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 4,
+    "doorlockFile": "families.lua",
+    "defaultJobs": [
+      "families"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-firedept",
+    "name": "Fire Department",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 30,
+    "doorlockFile": "firedept.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-fleeca",
+    "name": "Fleeca",
+    "version": "1.0.0",
+    "category": "Banks & Heists",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 6,
+    "doors": 36,
+    "doorlockFile": "fleeca.lua",
+    "defaultJobs": [
+      "fleeca"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-harmony",
+    "name": "Harmony",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 3,
+    "doorlockFile": "harmony.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-haters",
+    "name": "Haters",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 3,
+    "doorlockFile": "haters.lua",
+    "defaultJobs": [],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-hayes",
+    "name": "Hayes",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 5,
+    "doorlockFile": "hayes.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-hornys",
+    "name": "Hornys",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 15,
+    "doorlockFile": "hornys.lua",
+    "defaultJobs": [
+      "hornys"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-import",
+    "name": "Import",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 3,
+    "doorlockFile": "import.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-impound",
+    "name": "Impound",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 4,
+    "doorlockFile": "impound.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-koi",
+    "name": "Koi",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 11,
+    "doorlockFile": "koi.lua",
+    "defaultJobs": [
+      "koi"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-lamesapd",
+    "name": "LaMesa PD",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 21,
+    "doorlockFile": "lamesapd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "notes": "Needs `cfx-gabz-pdprops`"
+  },
+  {
+    "resource": "cfx-gabz-lost",
+    "name": "Lost",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "lost.lua",
+    "defaultJobs": [
+      "lost"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-lostsc",
+    "name": "Lost Slab City",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 3,
+    "doorlockFile": "lostsc.lua",
+    "defaultJobs": [
+      "lost"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-lscustoms",
+    "name": "LSCustoms",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 1,
+    "doorlockFile": "lscustoms.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-mapdata",
+    "name": "Mapdata",
+    "version": "1.0.4",
+    "category": "Core & Dependencies",
+    "requires": [],
+    "core": true,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 0,
+    "doors": 0,
+    "doorlockFile": "",
+    "defaultJobs": [],
+    "notes": "Required. Must start before every other Gabz map"
+  },
+  {
+    "resource": "cfx-gabz-marabunta",
+    "name": "Marabunta",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "marabunta.lua",
+    "defaultJobs": [
+      "marabunta"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-mba",
+    "name": "Maze Bank Arena",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 66,
+    "doorlockFile": "mazebank_arena.lua",
+    "defaultJobs": [
+      "mba"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-mirrorpark1",
+    "name": "Mirror Park 1",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 9,
+    "doorlockFile": "mirrorpark1.lua",
+    "defaultJobs": [],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-mirrorpark2",
+    "name": "Mirror Park 2",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "mirrorpark2.lua",
+    "defaultJobs": [],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-mrpd",
+    "name": "MRPD",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 31,
+    "doorlockFile": "mrpd.lua",
+    "defaultJobs": [
+      "offpolice",
+      "police"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-ottos",
+    "name": "Ottos",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-247",
+      "cfx-gabz-pizzeria"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 14,
+    "doorlockFile": "ottos.lua",
+    "defaultJobs": [
+      "ottos"
+    ],
+    "notes": "Needs `cfx-gabz-247` and `cfx-gabz-pizzeria`"
+  },
+  {
+    "resource": "cfx-gabz-pacificbank",
+    "name": "Pacific Bank",
+    "version": "1.0.2",
+    "category": "Banks & Heists",
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 36,
+    "doorlockFile": "pacificbank.lua",
+    "defaultJobs": [
+      "bank"
+    ],
+    "notes": "Needs `cfx-gabz-pdprops`"
+  },
+  {
+    "resource": "cfx-gabz-paletobank",
+    "name": "Paleto Bank",
+    "version": "1.0.2",
+    "category": "Banks & Heists",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 10,
+    "doorlockFile": "paletobank.lua",
+    "defaultJobs": [
+      "bank"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-paletocamp",
+    "name": "PaletoCamp",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 4,
+    "doorlockFile": "paletocamp.lua",
+    "defaultJobs": [
+      "paleto"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-paletoliquor",
+    "name": "Paleto Liquor",
+    "version": "1.0.0",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 2,
+    "doorlockFile": "paletoliquor.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-paletopd",
+    "name": "Paleto Sheriff",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 27,
+    "doorlockFile": "paletopd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "notes": "Needs `cfx-gabz-pdprops`"
+  },
+  {
+    "resource": "cfx-gabz-parkranger",
+    "name": "Park Ranger",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 7,
+    "doorlockFile": "parkranger.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-pdm",
+    "name": "PDM",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": true,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "pdm.lua",
+    "defaultJobs": [
+      "cardealer"
+    ],
+    "notes": "Conflicts with bob74_ipl. See the fix"
+  },
+  {
+    "resource": "cfx-gabz-pdprops",
+    "name": "PD Props",
+    "version": "1.0.2",
+    "category": "Core & Dependencies",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": true,
+    "bob74Conflict": false,
+    "pinCount": 0,
+    "doors": 0,
+    "doorlockFile": "",
+    "defaultJobs": [],
+    "notes": "Required for any PD. Start before the PDs"
+  },
+  {
+    "resource": "cfx-gabz-pearls",
+    "name": "Pearls",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 12,
+    "doorlockFile": "pearls.lua",
+    "defaultJobs": [
+      "pearls"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-pillbox",
+    "name": "Pillbox",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": true,
+    "pinCount": 1,
+    "doors": 25,
+    "doorlockFile": "pillbox.lua",
+    "defaultJobs": [
+      "ambulance"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-pinkcage",
+    "name": "Pinkcage",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 14,
+    "doorlockFile": "pinkcage.lua",
+    "defaultJobs": [],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-pizzeria",
+    "name": "Pizzeria",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": true,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 14,
+    "doorlockFile": "pizzeria.lua",
+    "defaultJobs": [
+      "unemployed"
+    ],
+    "notes": "Required by `cfx-gabz-ottos`"
+  },
+  {
+    "resource": "cfx-gabz-ponsonbys",
+    "name": "Ponsonbys",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 3,
+    "doors": 6,
+    "doorlockFile": "ponsonbys.lua",
+    "defaultJobs": [
+      "ponsonbys"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-prison",
+    "name": "Prison",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 54,
+    "doorlockFile": "prison.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-records",
+    "name": "Records",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 19,
+    "doorlockFile": "records.lua",
+    "defaultJobs": [
+      "records"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-sandypd",
+    "name": "Sandy Sheriff",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 21,
+    "doorlockFile": "sandypd.lua",
+    "defaultJobs": [
+      "police"
+    ],
+    "notes": "Needs `cfx-gabz-pdprops`"
+  },
+  {
+    "resource": "cfx-gabz-scenarios",
+    "name": "Scenarios",
+    "version": "1.0.1",
+    "category": "Core & Dependencies",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": true,
+    "bob74Conflict": false,
+    "pinCount": 0,
+    "doors": 0,
+    "doorlockFile": "",
+    "defaultJobs": [],
+    "notes": "Optional. Removes conflicting ped spawns"
+  },
+  {
+    "resource": "cfx-gabz-studio",
+    "name": "Record A Studio",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 4,
+    "doorlockFile": "studio.lua",
+    "defaultJobs": [
+      "studio"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-suburban",
+    "name": "SubUrban",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 4,
+    "doors": 4,
+    "doorlockFile": "suburban.lua",
+    "defaultJobs": [
+      "suburban"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-tattoo",
+    "name": "Tattoo",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 6,
+    "doors": 12,
+    "doorlockFile": "tattoo.lua",
+    "defaultJobs": [
+      "tattoo"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-townhall",
+    "name": "Townhall",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "requires": [
+      "cfx-gabz-mapdata",
+      "cfx-gabz-pdprops"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 26,
+    "doorlockFile": "townhall.lua",
+    "defaultJobs": [
+      "townhall"
+    ],
+    "notes": "Needs `cfx-gabz-pdprops`"
+  },
+  {
+    "resource": "cfx-gabz-triads",
+    "name": "Triads",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 9,
+    "doorlockFile": "triads.lua",
+    "defaultJobs": [
+      "triads"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-tuners",
+    "name": "Tuners",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 4,
+    "doorlockFile": "tunershop.lua",
+    "defaultJobs": [
+      "mechanic"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-vagos",
+    "name": "Vagos",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "vagos.lua",
+    "defaultJobs": [
+      "vagos"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-vbmarket",
+    "name": "Vespucci Beach Market",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 0,
+    "doorlockFile": "",
+    "defaultJobs": [],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-vu",
+    "name": "Vanilla Unicorn",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 6,
+    "doorlockFile": "vu.lua",
+    "defaultJobs": [
+      "unicorn"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-weedcamp",
+    "name": "WeedCamp",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 4,
+    "doorlockFile": "weedcamp.lua",
+    "defaultJobs": [
+      "weed"
+    ],
+    "notes": ""
+  },
+  {
+    "resource": "cfx-gabz-yachts",
+    "name": "Yachts",
+    "version": "1.0.0",
+    "category": "Leisure & Housing",
+    "requires": [
+      "cfx-gabz-mapdata"
+    ],
+    "core": false,
+    "sharedDep": false,
+    "bob74Conflict": false,
+    "pinCount": 1,
+    "doors": 0,
+    "doorlockFile": "",
+    "defaultJobs": [],
+    "notes": ""
+  }
+]

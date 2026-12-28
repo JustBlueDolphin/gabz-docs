@@ -1,5 +1,6 @@
 ---
 outline: [2, 3]
+description: Fix FiveM TxdStore, FragmentStore, and InteriorProxy Pool Full game crashes on Gabz MLO and vehicle servers.
 ---
 
 # Game Crashes

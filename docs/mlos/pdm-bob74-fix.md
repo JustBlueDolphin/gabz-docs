@@ -1,5 +1,6 @@
 ---
 outline: [2, 3]
+description: Complete verified 3-file bob74_ipl fix for Gabz PDM collisions, duplicate showroom props, and vanilla interior overlap on FiveM.
 ---
 
 # PDM / Bob74 IPL Conflict Fixes

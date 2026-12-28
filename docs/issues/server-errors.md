@@ -1,5 +1,6 @@
 ---
 outline: [2, 3]
+description: Fix FiveM FXServer console errors for Gabz packs including missing dependencies (pdprops, mapdata), gameBuild 2545, assetpacks, and Keymaster entitlements.
 ---
 
 # Server Console Errors

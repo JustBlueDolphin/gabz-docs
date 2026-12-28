@@ -1,3 +1,7 @@
+---
+description: Diagnose and resolve FiveM MLO YMAP, occlusion, and collision conflicts between Gabz maps and other creators' maps using Springo Duplicate File Finder.
+---
+
 # MLO Conflicts
 
 ## Why conflicts happen with other MLO creators

@@ -1,6 +1,18 @@
-# server.cfg Order
+---
+aside: false
+description: Interactive FiveM server.cfg builder for Gabz MLOs with automatic dependency resolution, bob74_ipl ordering, and pool size configuration.
+---
 
-Copy this into your `server.cfg`. The order matters: `cfx-gabz-mapdata` goes first, then `cfx-gabz-scenarios`, `cfx-gabz-pdprops`, and shared dependencies (`cfx-gabz-247` and `cfx-gabz-pizzeria` before `cfx-gabz-ottos`). Comment out or remove any maps you don't use.
+# server.cfg Builder & Load Order
+
+Select the Gabz MLOs you want to run and generate a clean, dependency-safe `server.cfg` block automatically. Required dependencies (`cfx-gabz-mapdata`, `cfx-gabz-pdprops`, `cfx-gabz-247`, `cfx-gabz-pizzeria`) and `bob74_ipl` ordering are handled for you.
+
+<ServerCfgBuilder />
+
+---
+
+<details>
+<summary>Show static full copy-paste server.cfg (all 70 MLOs)</summary>
 
 ```ini
 # Stop "Pool Full" crashes (see Common Issues -> Pool Sizes)
@@ -93,6 +105,9 @@ ensure cfx-gabz-pinkcage
 ensure cfx-gabz-yachts
 ```
 
-::: tip Shortcut
-If all maps sit in a `[gabzmaps]` folder, `ensure [gabzmaps]` starts them all. You lose control of the order, though. If you get missing props or broken PDs, switch to the list above.
+</details>
+
+::: tip Using `exec gabz.cfg` or `ensure [gabzmaps]`
+- **Cleanest setup:** click **Download `gabz.cfg`** above, place it next to `server.cfg`, and add `exec gabz.cfg` to your main `server.cfg`.
+- **`ensure [gabzmaps]`:** starts every folder in `[gabzmaps]` automatically, but you lose explicit load-order control. If PDs have missing props or Ottos breaks, switch to the generated list above.
 :::

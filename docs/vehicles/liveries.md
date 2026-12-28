@@ -1,3 +1,7 @@
+---
+description: Create custom add-on .yft liveries for 97 Gabz FiveM vehicles using YFT Livery Maker, with templates, DXT5 mipmap tips, and troubleshooting.
+---
+
 # Add-on Liveries
 
 Add your own liveries to Gabz cars with **[YFT Livery Maker](https://github.com/JustBlueDolphin/YftLiveryMaker)**, a free Windows tool. Pick the car, drop in your artwork and click **Make liveries**. It writes the livery `.yft` files and the texture (DXT5, 10 mipmaps), and adds the `carcols.meta` and `vehicle_names.lua` entries so the livery shows up in the mod shop.
