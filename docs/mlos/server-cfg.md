@@ -15,8 +15,8 @@ Select the Gabz MLOs you want to run and generate a clean, dependency-safe `serv
 <summary>Show static full copy-paste server.cfg (all 70 MLOs)</summary>
 
 ```ini
-# Stop "Pool Full" crashes (see Common Issues -> Pool Sizes)
-increase_pool_size "TxdStore" 50000
+# Optional: uncomment only if you also stream other heavy assets (clothing/cars) or hit "Pool Full" crashes
+# increase_pool_size "TxdStore" 50000
 
 # --- Core & shared dependencies (keep at the top) ---
 ensure cfx-gabz-mapdata

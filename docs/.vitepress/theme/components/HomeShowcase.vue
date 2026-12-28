@@ -285,7 +285,7 @@ function copySpawnCode(code: string) {
           <h3 class="hs-track-title">Installing Gabz MLOs</h3>
           <ol class="hs-track-steps">
             <li>Subscribe to <strong>Maps</strong> on Tebex &amp; download from Keymaster into <code>resources/[gabzmaps]</code></li>
-            <li>Build dependency-safe load order &amp; <code>TxdStore</code> pool in the <strong>server.cfg Builder</strong></li>
+            <li>Build dependency-safe load order in the <strong>server.cfg Builder</strong> (raise pools only if needed with other packs)</li>
             <li>Apply the <strong>PDM / Bob74 IPL Fix</strong> (if used), optional <strong>Door Locks</strong>, clear cache &amp; restart</li>
           </ol>
           <div class="hs-track-actions">

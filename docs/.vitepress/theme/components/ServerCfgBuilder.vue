@@ -134,7 +134,7 @@ const userSelected = ref<Set<string>>(new Set(catalog.map((m) => m.resource)))
 // Server options
 const gameBuild = ref<GameBuildOption>('3258')
 const useBob74 = ref(false)
-const includePoolFixes = ref(true)
+const includePoolFixes = ref(false)
 const poolMode = ref<PoolFixMode>('txd')
 const includeVehicles = ref(false)
 const includeComments = ref(true)
@@ -585,7 +585,7 @@ function downloadConfig() {
         <div class="scb-opt-field">
           <label class="scb-toggle-label">
             <input v-model="includePoolFixes" type="checkbox" class="scb-checkbox" />
-            <span>Include Pool Size Fixes</span>
+            <span>Include Pool Size Fixes <small class="scb-opt-hint">(optional — only if streaming other heavy assets)</small></span>
           </label>
           <div
             v-if="includePoolFixes"
@@ -1073,6 +1073,12 @@ function downloadConfig() {
   color: var(--vp-c-text-1);
   cursor: pointer;
   user-select: none;
+}
+
+.scb-opt-hint {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--vp-c-text-3);
 }
 
 .scb-seg-group {

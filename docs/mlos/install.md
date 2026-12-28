@@ -52,9 +52,6 @@ Use the interactive [server.cfg Builder](./server-cfg) to pick only the MLOs you
 # --- Top of server.cfg ---
 sv_enforceGameBuild 3258
 
-# Optional: only needed if you run many MLOs + other streamed assets (clothing/cars) or hit Pool Full crashes
-increase_pool_size "TxdStore" 50000
-
 # --- Core & shared dependencies (always first) ---
 ensure cfx-gabz-mapdata
 ensure cfx-gabz-scenarios
@@ -68,6 +65,16 @@ ensure cfx-gabz-pillbox
 ensure cfx-gabz-pdm
 # ...
 ```
+
+::: info Optional: raising pool sizes (only if you stream other heavy assets)
+Gabz MLOs by themselves do **not** require custom pool increases. Only add `increase_pool_size` near the top of `server.cfg` if your server also streams other heavy assets (clothing/EUP, extra MLOs, or vehicle packs) that fill up the default pools and trigger `TxdStore` or interior `Pool Full` crashes:
+
+```ini
+increase_pool_size "TxdStore" 50000
+```
+
+See the [Pool Size Calculator](/issues/pool-sizes) if a crash names a different pool (such as `InteriorProxy`, `StaticBounds`, or `FragmentStore`).
+:::
 
 ## 4. Apply `bob74_ipl` fix & door locks (if used)
 

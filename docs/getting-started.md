@@ -53,17 +53,11 @@ resources/
 
 ### 2. Build one combined `server.cfg`
 
-Generate your MLO block automatically in the **[server.cfg Builder](/mlos/server-cfg)** (toggle **Gabz Vehicle Pack** on). If your server also streams additional clothing, MLOs, or third-party vehicle packs that fill up the default pools, include the optional `increase_pool_size` lines near the top:
+Generate your MLO block automatically in the **[server.cfg Builder](/mlos/server-cfg)** (toggle **Gabz Vehicle Pack** on):
 
 ```ini
 # --- 1. Top of server.cfg ---
 sv_enforceGameBuild 3258
-
-# Optional: uncomment/include if running full packs + other streamed assets or seeing Pool Full crashes
-increase_pool_size "TxdStore" 50000
-increase_pool_size "FragmentStore" 30000
-increase_pool_size "InteriorProxy" 450
-increase_pool_size "StaticBounds" 5000
 
 # --- 2. Only if using bob74_ipl (must start BEFORE mapdata) ---
 # ensure bob74_ipl
@@ -80,6 +74,19 @@ ensure cfx-gabz-pizzeria
 ensure gb_vehicles_audio
 ensure [gbveh]
 ```
+
+::: info Optional: raising pool sizes (only if you stream other heavy assets)
+Only add `increase_pool_size` lines near the top of `server.cfg` if you also run other heavy streamed assets (EUP/clothing, extra MLOs, or third-party vehicle packs) that fill up GTA V's default pools or trigger `Pool Full` crashes:
+
+```ini
+increase_pool_size "TxdStore" 50000
+increase_pool_size "FragmentStore" 30000
+increase_pool_size "InteriorProxy" 450
+increase_pool_size "StaticBounds" 5000
+```
+
+See the [Pool Size Calculator](/issues/pool-sizes) for all FiveM maximums.
+:::
 
 ### 3. Complete post-install configuration
 
