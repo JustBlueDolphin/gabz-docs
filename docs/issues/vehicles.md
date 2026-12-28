@@ -26,11 +26,45 @@ All 6 vehicle resources need a server artifact that supports asset packs. Update
 
 ## No engine sound / wrong engine sound
 
-Every car's engine sounds live in **`gb_vehicles_audio`**. Without it, cars fall back to a default GTA sound or make no sound at all.
+Every Gabz car's engine sounds live in **`gb_vehicles_audio`**. Without it—or if your server exceeds FiveM's add-on audio limit—cars fall back to a default GTA sound or go completely silent.
 
-- Make sure `gb_vehicles_audio` is in your `[gbveh]` folder and starts. `ensure [gbveh]` covers it.
-- Don't rename anything inside `sfx/` or `audioconfig/`. The sound names are linked to the folder names.
-- Players may need to reconnect after you add it.
+### 1. Check `gb_vehicles_audio` first
+
+- Make sure `gb_vehicles_audio` is in your `[gbveh]` folder and starts (`ensure [gbveh]` covers it).
+- Don't rename or edit anything inside `gb_vehicles_audio` (`sfx/` or `audioconfig/`). The resource is protected by FiveM Asset Escrow and sound names are tied to the internal paths.
+- Have players fully reconnect after adding or moving it.
+
+### 2. FiveM's hardcoded add-on audio limit
+
+::: warning There is no setting or pool size that raises this limit
+GTA V / FiveM has a **hardcoded engine cap** on how many add-on audio banks (`AUDIO_WAVEPACK`, `AUDIO_GAMEDATA`, `AUDIO_SOUNDDATA`, `AUDIO_SYNTHDATA`) can be mounted at the same time across your entire server (roughly **175–190** custom sounds depending on game build).
+
+Unlike `TxdStore` or `FragmentStore`, **there is no `increase_pool_size` command, convar, or config flag** that lets you load more add-on audio. Once you pass the cap, later-loaded sounds simply fail silently with **no error in the server console**.
+:::
+
+`gb_vehicles_audio` alone registers **71** `AUDIO_GAMEDATA` / `AUDIO_SOUNDDATA` entries, **59** `AUDIO_WAVEPACK` banks, and **38** `AUDIO_SYNTHDATA` entries. When combined with other add-on car packs, standalone engine sound packs, custom weapon sounds, or server-sided siren packs, servers easily exceed the engine ceiling.
+
+#### How to confirm you hit the audio limit
+
+Move `ensure gb_vehicles_audio` **above** your other add-on vehicle and sound resources in `server.cfg` and restart:
+
+```ini
+ensure gb_vehicles_audio
+ensure [gbveh]
+# ...other add-on vehicle and sound packs below
+```
+
+Because FiveM mounts audio banks in start order, if Gabz cars suddenly regain their engine sounds while cars from later-started packs go silent, you have hit the global FiveM add-on audio limit.
+
+#### How to fix it
+
+Because you cannot raise the cap, the fix is to **stay under the limit** by trimming unused and duplicate add-on audio:
+
+1. **Audit how many add-on audio banks your server loads.** Open your `resources` folder in VS Code, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>, and search for `AUDIO_WAVEPACK` and `AUDIO_GAMEDATA`. Every active `data_file` consumes slots—even if nobody is spawning or driving those vehicles.
+2. **Remove unused & duplicate sound packs.** Many third-party add-on cars bundle duplicate copies of the same engine sound pack. Delete unused sound packs, keep only **one** copy of any shared sound bank, and point multiple cars to that same `<audioNameHash>` instead of mounting it twice.
+3. **Use vanilla GTA V sounds for non-essential third-party cars.** On unencrypted third-party vehicle packs that don't truly need bespoke audio, edit their `vehicles.meta` to point `<audioNameHash>` at a close vanilla GTA V vehicle (for example `jugular`, `coquette4`, `dominator3`, `drafter`, or `elegy`) and remove their `AUDIO_WAVEPACK` / `AUDIO_GAMEDATA` / `AUDIO_SOUNDDATA` entries from `fxmanifest.lua`.
+4. **Check custom weapon & siren packs too.** Server-sided weapon sounds and siren packs count toward the same global audio bank limit—disable any packs you aren't actively using.
+5. **Keep `gb_vehicles_audio` near the top of your audio/vehicle load order** so Gabz vehicles always claim slots first, then clear `cache` and perform a full server restart.
 
 ## Gabz wheels missing from the mod shop
 
