@@ -544,11 +544,17 @@ async function copyOutput() {
   box-shadow: none;
 }
 
-/* --- Pool Cards Grid --- */
+/* --- Pool Cards Grid (2 balanced columns = 5 even rows, no orphan & no truncated names) --- */
 .pc-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 720px) {
+  .pc-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .pc-card {

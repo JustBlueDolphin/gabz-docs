@@ -1079,7 +1079,7 @@ onBeforeUnmount(() => {
 
         <div class="if-card-title">{{ entry.issue.title }}</div>
 
-        <div class="if-snippet">
+        <div class="if-snippet" :class="categoryBadgeClass(entry.issue.category) + '-bar'">
           <code>{{ entry.issue.snippet }}</code>
         </div>
 
@@ -1465,11 +1465,28 @@ onBeforeUnmount(() => {
   overflow-x: auto;
 }
 
+.if-snippet.if-cat-crash-bar {
+  border-left-color: #f87171;
+}
+
+.if-snippet.if-cat-console-bar {
+  border-left-color: var(--gabz-amber);
+}
+
+.if-snippet.if-cat-mlo-bar {
+  border-left-color: var(--gabz-mint);
+}
+
+.if-snippet.if-cat-veh-bar {
+  border-left-color: #38bdf8;
+}
+
 .if-snippet code {
   font-family: var(--vp-font-family-mono);
   font-size: 12px;
   color: var(--vp-c-text-1);
   background: transparent !important;
+  border: none !important;
   padding: 0 !important;
   white-space: pre-wrap;
   word-break: break-word;
@@ -1563,6 +1580,7 @@ onBeforeUnmount(() => {
   line-height: 1.5;
   color: var(--vp-c-text-1);
   background: transparent !important;
+  border: none !important;
   padding: 0 !important;
 }
 

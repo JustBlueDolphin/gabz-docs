@@ -249,8 +249,8 @@ watch([query, activeSection], () => applyFilter())
   top: calc(var(--vp-nav-height) + 8px);
   z-index: 10;
   margin: 16px 0 18px;
-  padding: 12px;
-  border-radius: 12px;
+  padding: 12px 14px;
+  border-radius: var(--gabz-radius-lg, 14px);
   background: var(--gabz-card-bg);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -431,6 +431,7 @@ watch([query, activeSection], () => applyFilter())
 
 .tf-wrap :deep(td code) {
   cursor: pointer;
+  white-space: nowrap;
   transition: background-color 0.15s, color 0.15s, transform 0.1s;
 }
 

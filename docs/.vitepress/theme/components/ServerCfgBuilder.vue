@@ -568,7 +568,7 @@ function downloadConfig() {
         <span class="scb-eyebrow">Server Options</span>
       </div>
 
-      <div class="scb-options-grid">
+      <div class="scb-options-row-top">
         <!-- Game Build Selector -->
         <div class="scb-opt-field">
           <label for="scb-game-build" class="scb-opt-label">
@@ -582,7 +582,7 @@ function downloadConfig() {
         </div>
 
         <!-- Pool Size Fixes Toggle + Mode -->
-        <div class="scb-opt-field scb-opt-pool">
+        <div class="scb-opt-field">
           <label class="scb-toggle-label">
             <input v-model="includePoolFixes" type="checkbox" class="scb-checkbox" />
             <span>Include Pool Size Fixes</span>
@@ -613,13 +613,15 @@ function downloadConfig() {
             </button>
           </div>
         </div>
+      </div>
 
+      <div class="scb-options-row-bottom">
         <!-- Using bob74_ipl -->
         <label class="scb-opt-toggle-card" :class="{ active: useBob74 }">
           <input v-model="useBob74" type="checkbox" class="scb-checkbox" />
           <span class="scb-opt-toggle-text">
             <strong>Using <code>bob74_ipl</code></strong>
-            <small>Places <code>ensure bob74_ipl</code> above mapdata</small>
+            <small>Starts <code>bob74_ipl</code> above mapdata</small>
           </span>
         </label>
 
@@ -637,7 +639,7 @@ function downloadConfig() {
           <input v-model="includeComments" type="checkbox" class="scb-checkbox" />
           <span class="scb-opt-toggle-text">
             <strong>Section comments</strong>
-            <small>Organize config with <code># ---</code> headers</small>
+            <small>Group lines with <code>#</code> headers</small>
           </span>
         </label>
       </div>
@@ -987,32 +989,36 @@ function downloadConfig() {
   justify-content: space-between;
 }
 
-.scb-options-grid {
+.scb-options-row-top {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: minmax(200px, 0.72fr) minmax(0, 1.28fr);
   gap: 10px;
   align-items: stretch;
+}
+
+.scb-options-row-bottom {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  align-items: stretch;
+}
+
+@media (max-width: 760px) {
+  .scb-options-row-top,
+  .scb-options-row-bottom {
+    grid-template-columns: 1fr;
+  }
 }
 
 .scb-opt-field {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 6px;
+  gap: 7px;
   padding: 10px 12px;
-  border-radius: 10px;
+  border-radius: var(--gabz-radius-md, 10px);
   background: var(--vp-c-bg);
   border: 1px solid var(--vp-c-border);
-}
-
-.scb-opt-pool {
-  grid-column: span 1;
-}
-
-@media (min-width: 720px) {
-  .scb-opt-pool {
-    grid-column: span 2;
-  }
 }
 
 .scb-opt-label {
@@ -1035,14 +1041,19 @@ function downloadConfig() {
 
 .scb-select {
   width: 100%;
-  padding: 6px 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 7px 32px 7px 10px;
   font-size: 13px;
   font-weight: 600;
   font-family: var(--vp-font-family-mono);
   color: var(--vp-c-text-1);
-  background: var(--vp-c-bg-soft);
+  background-color: var(--vp-c-bg-soft);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
   border: 1px solid var(--vp-c-border);
-  border-radius: 7px;
+  border-radius: var(--gabz-radius-sm, 8px);
   outline: none;
   cursor: pointer;
   transition: border-color 0.15s ease;

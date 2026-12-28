@@ -28,7 +28,7 @@ function copyConnect() {
     <div class="gb-banner-sub">
       <div class="gb-banner-head">
         <img :src="withBase('/images/gabz-icon.png')" alt="Gabz logo" class="gb-banner-logo" />
-        <div>
+        <div class="gb-banner-titles">
           <div class="gb-banner-eyebrow">
             <span class="gb-badge-mint">SUBSCRIPTION FIRST</span>
             <span>Official Gabz Tebex Store</span>
@@ -60,12 +60,14 @@ function copyConnect() {
     </div>
 
     <div class="gb-banner-showcase">
-      <div class="gb-banner-eyebrow">
-        <span class="gb-live-dot"></span>
-        <span>Public FiveM Showcase Server</span>
+      <div class="gb-banner-showcase-top">
+        <div class="gb-banner-eyebrow">
+          <span class="gb-live-dot"></span>
+          <span>Public FiveM Showcase Server</span>
+        </div>
+        <h4>Preview every MLO &amp; vehicle in-game</h4>
+        <p>Press <kbd>F8</kbd> in FiveM and paste this command to walk through interiors and test drive cars live:</p>
       </div>
-      <h4>Preview every MLO &amp; vehicle in-game</h4>
-      <p>Press <kbd>F8</kbd> in FiveM and paste this command to walk through interiors and test drive cars live:</p>
       <button type="button" class="gb-cmd-box" @click="copyConnect">
         <code>connect showcase.gabzv.com</code>
         <span class="gb-cmd-action" :class="{ copied }">
@@ -84,20 +86,50 @@ function copyConnect() {
   margin: 20px 0 28px;
 }
 
+/* Inside narrow doc columns (~688px), stack cleanly so badges & commands never wrap or truncate */
 .gb-banner.compact {
+  grid-template-columns: 1fr;
+  gap: 12px;
   margin: 16px 0 24px;
 }
 
 .gb-banner-sub,
 .gb-banner-showcase {
-  padding: 22px 24px;
-  border-radius: 16px;
+  padding: 20px 22px;
+  border-radius: var(--gabz-radius-lg, 14px);
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-card-border);
   box-shadow: var(--gabz-card-shadow);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  min-width: 0;
+}
+
+.gb-banner.compact .gb-banner-sub,
+.gb-banner.compact .gb-banner-showcase {
+  padding: 16px 18px;
+}
+
+.gb-banner.compact .gb-banner-showcase {
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.gb-banner.compact .gb-banner-showcase-top {
+  flex: 1 1 260px;
+}
+
+.gb-banner.compact .gb-banner-showcase-top p {
+  margin-bottom: 0 !important;
+}
+
+.gb-banner.compact .gb-cmd-box {
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 260px;
 }
 
 .gb-banner-sub {
@@ -112,21 +144,26 @@ function copyConnect() {
 .gb-banner-head {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 13px;
   margin-bottom: 10px;
 }
 
+.gb-banner-titles {
+  min-width: 0;
+}
+
 .gb-banner-logo {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--gabz-radius-md, 10px);
   flex-shrink: 0;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
 }
 
 .gb-banner-eyebrow {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   font-size: 12px;
   font-weight: 600;
@@ -143,6 +180,8 @@ function copyConnect() {
   border: 1px solid var(--gabz-mint-border);
   padding: 2px 8px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .gb-live-dot {
@@ -151,6 +190,7 @@ function copyConnect() {
   border-radius: 50%;
   background: var(--gabz-mint);
   box-shadow: 0 0 10px var(--gabz-mint);
+  flex-shrink: 0;
 }
 
 .gb-banner h3,
@@ -158,20 +198,21 @@ function copyConnect() {
   margin: 0 !important;
   padding: 0 !important;
   border: none !important;
-  font-size: 19px;
+  font-size: 18px;
   font-weight: 800;
   color: var(--vp-c-text-1);
   letter-spacing: -0.02em;
+  line-height: 1.25;
 }
 
 .gb-banner h4 {
-  font-size: 17px;
-  margin-bottom: 8px !important;
+  font-size: 16px;
+  margin-bottom: 6px !important;
 }
 
 .gb-banner p {
-  margin: 0 0 16px !important;
-  font-size: 14px;
+  margin: 0 0 14px !important;
+  font-size: 13.5px;
   line-height: 1.55;
   color: var(--vp-c-text-2);
 }
@@ -186,15 +227,16 @@ function copyConnect() {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 9px 16px;
-  border-radius: 10px;
-  font-size: 13.5px;
+  padding: 8px 16px;
+  border-radius: var(--gabz-radius-sm, 8px);
+  font-size: 13px;
   font-weight: 800;
   text-decoration: none !important;
   color: #06131c !important;
   background: linear-gradient(135deg, #19f5b2 0%, #00d696 100%);
-  box-shadow: 0 8px 22px -6px rgba(25, 245, 178, 0.45);
+  box-shadow: 0 6px 20px -6px rgba(25, 245, 178, 0.45);
   transition: transform 0.15s ease, filter 0.15s ease;
+  white-space: nowrap;
 }
 
 .gb-cta-primary:hover {
@@ -205,8 +247,8 @@ function copyConnect() {
 .gb-cta-secondary {
   display: inline-flex;
   align-items: center;
-  padding: 9px 14px;
-  border-radius: 10px;
+  padding: 8px 14px;
+  border-radius: var(--gabz-radius-sm, 8px);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none !important;
@@ -214,6 +256,7 @@ function copyConnect() {
   background: var(--vp-c-bg);
   border: 1px solid var(--vp-c-border);
   transition: border-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
 }
 
 .gb-cta-secondary:hover {
@@ -227,8 +270,8 @@ function copyConnect() {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 10px 12px;
-  border-radius: 10px;
+  padding: 9px 12px;
+  border-radius: var(--gabz-radius-md, 10px);
   border: 1px solid var(--vp-c-border);
   background: var(--vp-c-bg);
   cursor: pointer;
@@ -245,9 +288,8 @@ function copyConnect() {
   font-size: 12.5px;
   color: var(--vp-c-text-1);
   background: transparent !important;
+  border: none !important;
   padding: 0 !important;
-  overflow: hidden;
-  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
@@ -269,6 +311,11 @@ function copyConnect() {
 @media (max-width: 820px) {
   .gb-banner {
     grid-template-columns: 1fr;
+  }
+
+  .gb-banner.compact .gb-cmd-box {
+    width: 100%;
+    min-width: 0;
   }
 }
 </style>

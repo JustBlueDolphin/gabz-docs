@@ -149,6 +149,9 @@ function buildDeepLink(pinId: string): string {
   return path
 }
 
+const LOCK_SVG_HTML =
+  '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-1px;margin-right:4px"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>'
+
 function buildDoorlockHtml(pin: MloPin): string {
   const doors = pin.doors ?? 0
   if (doors <= 0) return ''
@@ -160,7 +163,7 @@ function buildDoorlockHtml(pin: MloPin): string {
     const jobText = jobs.map((j) => escapeHtml(j)).join(', ')
     return `
       <div class="mlo-pop-meta mlo-pop-meta-warn" title="Check and update this default job name to match your framework before going live">
-        <span>🔒 ${doorLabel} · default job: <strong>${jobText}</strong></span>
+        <span>${LOCK_SVG_HTML}${doorLabel} · default job: <strong>${jobText}</strong></span>
       </div>
     `
   }
@@ -171,7 +174,7 @@ function buildDoorlockHtml(pin: MloPin): string {
       : ' · no default job'
   return `
     <div class="mlo-pop-meta mlo-pop-meta-doors">
-      <span>🔒 ${doorLabel}${jobSuffix}</span>
+      <span>${LOCK_SVG_HTML}${doorLabel}${jobSuffix}</span>
     </div>
   `
 }
@@ -516,11 +519,22 @@ onBeforeUnmount(() => {
           <button type="button" @click="resetView" title="Reset map view">Reset</button>
           <button
             type="button"
+            class="mlo-btn-icon"
             :class="{ active: isFullscreen }"
             :title="isFullscreen ? 'Exit fullscreen (Esc)' : 'Expand map fullscreen'"
             @click="toggleFullscreen"
           >
-            {{ isFullscreen ? '✕ Exit' : '⤢ Fullscreen' }}
+            <svg v-if="!isFullscreen" class="mlo-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 3 21 3 21 9" />
+              <polyline points="9 21 3 21 3 15" />
+              <line x1="21" y1="3" x2="14" y2="10" />
+              <line x1="3" y1="21" x2="10" y2="14" />
+            </svg>
+            <svg v-else class="mlo-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+            <span>{{ isFullscreen ? 'Exit' : 'Fullscreen' }}</span>
           </button>
         </div>
       </div>
@@ -592,7 +606,11 @@ onBeforeUnmount(() => {
                       : `${pin.doors} door locks`
                   "
                 >
-                  🔒 {{ pin.doors }}
+                  <svg class="mlo-lock-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                  {{ pin.doors }}
                 </span>
               </span>
             </span>
@@ -654,7 +672,7 @@ onBeforeUnmount(() => {
 .mlo-map-shell {
   margin-top: 16px;
   border: 1px solid var(--gabz-card-border);
-  border-radius: 12px;
+  border-radius: var(--gabz-radius-lg, 14px);
   overflow: hidden;
   background: var(--vp-c-bg-soft);
   box-shadow: var(--gabz-card-shadow);
@@ -712,7 +730,11 @@ onBeforeUnmount(() => {
 }
 
 .mlo-style-toggle button {
-  padding: 6px 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 36px;
+  padding: 0 11px;
   font-size: 12.5px;
   font-weight: 600;
   border-radius: 8px;
@@ -722,6 +744,12 @@ onBeforeUnmount(() => {
   cursor: pointer;
   white-space: nowrap;
   transition: all 0.15s ease;
+}
+
+.mlo-ico {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
 }
 
 .mlo-style-toggle button:hover {
@@ -898,6 +926,9 @@ onBeforeUnmount(() => {
 }
 
 .mlo-door-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
   font-size: 10.5px;
   font-weight: 600;
   padding: 1px 6px;
@@ -907,6 +938,13 @@ onBeforeUnmount(() => {
   color: var(--vp-c-text-2);
   font-variant-numeric: tabular-nums;
   line-height: 1.4;
+}
+
+.mlo-lock-svg {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  opacity: 0.82;
 }
 
 .mlo-door-pill.warn {
@@ -1069,6 +1107,36 @@ onBeforeUnmount(() => {
     border-right: none;
     border-bottom: 1px solid var(--vp-c-border);
   }
+}
+
+/* Dark-themed Leaflet Zoom Controls */
+.mlo-map-canvas :deep(.leaflet-bar) {
+  border: 1px solid rgba(148, 163, 184, 0.28) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35) !important;
+}
+
+.mlo-map-canvas :deep(.leaflet-bar a) {
+  background-color: rgba(12, 16, 29, 0.88) !important;
+  color: #e2e8f0 !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2) !important;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.mlo-map-canvas :deep(.leaflet-bar a:last-child) {
+  border-bottom: none !important;
+}
+
+.mlo-map-canvas :deep(.leaflet-bar a:hover) {
+  background-color: rgba(25, 245, 178, 0.18) !important;
+  color: #19f5b2 !important;
 }
 
 /* Leaflet pin, selected halo & popup styles */

@@ -92,7 +92,7 @@ function copyShowcase() {
 .gb-sidebar-card {
   margin-top: 20px;
   padding: 14px;
-  border-radius: 12px;
+  border-radius: var(--gabz-radius-lg, 14px);
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-mint-border);
   box-shadow: var(--gabz-card-shadow);
@@ -195,7 +195,7 @@ function copyShowcase() {
 .gb-doc-helpbar {
   margin: 28px 0 8px;
   padding: 14px 18px;
-  border-radius: 12px;
+  border-radius: var(--gabz-radius-lg, 14px);
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-card-border);
   display: flex;

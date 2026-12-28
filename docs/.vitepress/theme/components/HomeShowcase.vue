@@ -557,12 +557,6 @@ function copySpawnCode(code: string) {
           </div>
         </article>
       </div>
-
-      <div class="hs-showroom-footer">
-        <a :href="withBase('/vehicles/spawn-codes')" class="hs-showroom-cta">
-          Browse All 151 Vehicles →
-        </a>
-      </div>
     </section>
 
     <!-- 7. Supported Frameworks & Open-Source Ecosystem Strip -->
@@ -783,7 +777,7 @@ function copySpawnCode(code: string) {
 .hs-pillar-card {
   display: flex;
   flex-direction: column;
-  border-radius: 18px;
+  border-radius: var(--gabz-radius-lg, 14px);
   overflow: hidden;
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-card-border);
@@ -820,8 +814,8 @@ function copySpawnCode(code: string) {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(6, 11, 22, 0.45) 0%,
-    rgba(6, 11, 22, 0.12) 45%,
+    rgba(6, 11, 22, 0.65) 0%,
+    rgba(6, 11, 22, 0.14) 45%,
     rgba(6, 11, 22, 0.78) 100%
   );
 }
@@ -999,7 +993,7 @@ function copySpawnCode(code: string) {
   display: flex;
   flex-direction: column;
   padding: 20px 22px;
-  border-radius: 16px;
+  border-radius: var(--gabz-radius-lg, 14px);
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-card-border);
   box-shadow: var(--gabz-card-shadow);
@@ -1114,7 +1108,7 @@ function copySpawnCode(code: string) {
 .hs-mlo-card {
   display: flex;
   flex-direction: column;
-  border-radius: 15px;
+  border-radius: var(--gabz-radius-lg, 14px);
   overflow: hidden;
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-card-border);
@@ -1211,7 +1205,7 @@ function copySpawnCode(code: string) {
 .hs-veh-card {
   display: flex;
   flex-direction: column;
-  border-radius: 16px;
+  border-radius: var(--gabz-radius-lg, 14px);
   overflow: hidden;
   background: var(--gabz-card-bg);
   border: 1px solid var(--gabz-card-border);

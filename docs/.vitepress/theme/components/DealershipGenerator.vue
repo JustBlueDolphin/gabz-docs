@@ -929,7 +929,7 @@ onBeforeUnmount(() => {
 }
 
 .dg-mult-input {
-  width: 62px;
+  width: 54px;
   padding: 3px 4px;
   font-size: 12.5px;
   font-weight: 700;
@@ -940,6 +940,13 @@ onBeforeUnmount(() => {
   outline: none;
   text-align: right;
   font-variant-numeric: tabular-nums;
+  -moz-appearance: textfield;
+}
+
+.dg-mult-input::-webkit-outer-spin-button,
+.dg-mult-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 .dg-mult-x {

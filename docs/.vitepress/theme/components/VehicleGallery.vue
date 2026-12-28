@@ -462,12 +462,12 @@ onBeforeUnmount(() => {
 
         <!-- Card Meta & Copy Button -->
         <div class="vg-card-body">
-          <div class="vg-card-head">
-            <div class="vg-card-titles">
+          <div class="vg-card-meta">
+            <div class="vg-card-top">
               <span class="vg-brand">{{ v.brand }}</span>
-              <h3 class="vg-name" :title="`${v.brand} ${v.name}`">{{ v.name }}</h3>
+              <span class="vg-price">{{ formatPrice(v.price) }}</span>
             </div>
-            <span class="vg-price">{{ formatPrice(v.price) }}</span>
+            <h3 class="vg-name" :title="`${v.brand} ${v.name}`">{{ v.name }}</h3>
           </div>
 
           <button
@@ -780,11 +780,16 @@ onBeforeUnmount(() => {
 }
 
 .vg-sort-select {
-  padding: 9px 30px 9px 12px;
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 9px 32px 9px 12px;
   font-size: 13px;
   font-weight: 600;
   color: var(--vp-c-text-1);
   background-color: var(--vp-c-bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
   border: 1px solid var(--vp-c-border);
   border-radius: 9px;
   cursor: pointer;
@@ -857,8 +862,9 @@ onBeforeUnmount(() => {
 
 .vg-toggle code {
   font-family: var(--vp-font-family-mono);
-  font-size: 11px;
-  padding: 0 4px !important;
+  font-size: 11.5px;
+  padding: 0 !important;
+  border: none !important;
   background: transparent !important;
   color: inherit !important;
 }
@@ -1166,15 +1172,18 @@ onBeforeUnmount(() => {
   justify-content: space-between;
 }
 
-.vg-card-head {
+.vg-card-meta {
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 8px;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
 }
 
-.vg-card-titles {
-  min-width: 0;
+.vg-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .vg-brand {
@@ -1185,15 +1194,18 @@ onBeforeUnmount(() => {
   letter-spacing: 0.08em;
   color: var(--vp-c-text-3);
   line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .vg-name {
-  margin: 2px 0 0 !important;
+  margin: 0 !important;
   padding: 0 !important;
   border: none !important;
   font-size: 15px !important;
   font-weight: 800 !important;
-  line-height: 1.25 !important;
+  line-height: 1.28 !important;
   color: var(--vp-c-text-1);
   white-space: nowrap;
   overflow: hidden;
@@ -1202,11 +1214,10 @@ onBeforeUnmount(() => {
 
 .vg-price {
   flex-shrink: 0;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 800;
   color: var(--vp-c-brand-1);
   font-variant-numeric: tabular-nums;
-  padding-top: 2px;
 }
 
 .vg-card.is-emergency .vg-price {
@@ -1244,6 +1255,7 @@ onBeforeUnmount(() => {
   font-weight: 600;
   color: var(--vp-c-text-1);
   background: transparent !important;
+  border: none !important;
   padding: 0 !important;
   overflow: hidden;
   text-overflow: ellipsis;
