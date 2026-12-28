@@ -71,6 +71,7 @@ const metrics: StatTile[] = [
 ]
 
 const mloLinks = [
+  { label: 'How to Install', href: '/mlos/install' },
   { label: 'Interactive Map', href: '/mlos/map' },
   { label: 'server.cfg Builder', href: '/mlos/server-cfg' },
   { label: 'All 70 MLOs', href: '/mlos/list' },
@@ -78,6 +79,7 @@ const mloLinks = [
 ]
 
 const vehicleLinks = [
+  { label: 'How to Install', href: '/vehicles/install' },
   { label: 'Visual Car Showroom', href: '/vehicles/spawn-codes' },
   { label: 'Framework Exporter', href: '/vehicles/dealership' },
   { label: 'Add-on Liveries', href: '/vehicles/liveries' },
@@ -261,9 +263,68 @@ function copySpawnCode(code: string) {
       </div>
     </section>
 
-    <!-- 2. Subscription & Showcase Spotlight -->
-    <section class="hs-section hs-spotlight-wrap" aria-label="Gabz subscription and showcase server">
-      <ShowcaseBanner />
+    <!-- 2. Clear 3-Step Setup Flow -->
+    <section class="hs-section hs-flow-wrap" aria-label="How to get started in 3 steps">
+      <div class="hs-section-head">
+        <div>
+          <div class="hs-eyebrow">GET STARTED IN MINUTES</div>
+          <h2 class="hs-heading">How to Install Gabz on Your Server</h2>
+        </div>
+        <a :href="withBase('/getting-started')" class="hs-head-btn">
+          Open Full Install Guide →
+        </a>
+      </div>
+
+      <div class="hs-steps-grid">
+        <div class="hs-step-card">
+          <div class="hs-step-top">
+            <span class="hs-step-num">01</span>
+            <span class="hs-step-tag">ACCESS</span>
+          </div>
+          <h3 class="hs-step-title">Subscribe &amp; Download</h3>
+          <p class="hs-step-desc">
+            Start with the <strong>Gabz Subscription</strong> on Tebex for instant Keymaster access to all 70 MLOs, plus grab the Vehicle Pack.
+          </p>
+          <div class="hs-step-links">
+            <a href="https://fivem.gabzv.com/category/subscription" target="_blank" rel="noopener" class="hs-step-link-primary">
+              Get Subscription ↗
+            </a>
+            <a :href="withBase('/getting-started')" class="hs-step-link">
+              Requirements →
+            </a>
+          </div>
+        </div>
+
+        <div class="hs-step-card">
+          <div class="hs-step-top">
+            <span class="hs-step-num">02</span>
+            <span class="hs-step-tag">MLOs</span>
+          </div>
+          <h3 class="hs-step-title">Install MLOs &amp; Build <code>server.cfg</code></h3>
+          <p class="hs-step-desc">
+            Drop <code>cfx-gabz-*</code> into <code>[gabzmaps]</code>, generate dependency-safe load order + pool sizes, and apply the Bob74 PDM fix.
+          </p>
+          <div class="hs-step-links">
+            <a :href="withBase('/mlos/install')" class="hs-step-link">MLO Install →</a>
+            <a :href="withBase('/mlos/server-cfg')" class="hs-step-link">server.cfg Builder →</a>
+          </div>
+        </div>
+
+        <div class="hs-step-card">
+          <div class="hs-step-top">
+            <span class="hs-step-num">03</span>
+            <span class="hs-step-tag">VEHICLES</span>
+          </div>
+          <h3 class="hs-step-title">Install Vehicles &amp; Dealerships</h3>
+          <p class="hs-step-desc">
+            Drop all 6 <code>gb_*</code> folders into <code>[gbveh]</code>, export Qbox / ESX / QBCore / vMenu vehicle lists, clear cache, and restart.
+          </p>
+          <div class="hs-step-links">
+            <a :href="withBase('/vehicles/install')" class="hs-step-link">Vehicle Install →</a>
+            <a :href="withBase('/vehicles/dealership')" class="hs-step-link">Framework Exporter →</a>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 3. Two Pillars: Gabz MLOs & Gabz Vehicles -->
@@ -274,7 +335,7 @@ function copySpawnCode(code: string) {
           <h2 class="hs-heading">Everything for Gabz MLOs &amp; Vehicles</h2>
         </div>
         <a :href="withBase('/getting-started')" class="hs-head-link">
-          7-Step Quick Start →
+          Full How-to-Install Guide →
         </a>
       </div>
 
@@ -559,7 +620,12 @@ function copySpawnCode(code: string) {
       </div>
     </section>
 
-    <!-- 7. Supported Frameworks & Open-Source Ecosystem Strip -->
+    <!-- 7. Subscription & Public Showcase Spotlight -->
+    <section class="hs-section" aria-label="Gabz subscription and showcase server">
+      <ShowcaseBanner />
+    </section>
+
+    <!-- 8. Supported Frameworks & Open-Source Ecosystem Strip -->
     <section class="hs-section hs-eco-section" aria-label="Supported frameworks and open-source tools">
       <div class="hs-section-head">
         <div>
@@ -763,6 +829,122 @@ function copySpawnCode(code: string) {
   font-size: 11.5px;
   color: var(--vp-c-text-3);
   line-height: 1.3;
+}
+
+/* ============================================================================
+   2. 3-Step Onboarding Flow
+   ============================================================================ */
+.hs-flow-wrap {
+  margin-top: 34px;
+}
+
+.hs-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hs-step-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px;
+  border-radius: var(--gabz-radius-lg, 14px);
+  background: var(--gabz-card-bg);
+  border: 1px solid var(--gabz-card-border);
+  box-shadow: var(--gabz-card-shadow);
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.hs-step-card:hover {
+  border-color: var(--gabz-mint-border);
+  transform: translateY(-2px);
+}
+
+.hs-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.hs-step-num {
+  font-family: var(--vp-font-family-mono);
+  font-size: 13px;
+  font-weight: 800;
+  color: #06131c;
+  background: linear-gradient(135deg, #19f5b2 0%, #00d696 100%);
+  padding: 2px 9px;
+  border-radius: 7px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hs-step-tag {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--vp-c-text-3);
+}
+
+.hs-step-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 16.5px;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--vp-c-text-1);
+}
+
+.hs-step-title code,
+.hs-step-desc code {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.88em;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-1);
+}
+
+.hs-step-desc {
+  margin: 7px 0 14px !important;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+  flex: 1;
+}
+
+.hs-step-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.hs-step-link-primary {
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 7px;
+  color: #06131c !important;
+  background: linear-gradient(135deg, #19f5b2 0%, #00d696 100%);
+}
+
+.hs-step-link {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--vp-c-brand-1) !important;
+}
+
+.hs-step-link:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+  .hs-steps-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ============================================================================

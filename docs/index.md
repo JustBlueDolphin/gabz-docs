@@ -13,10 +13,13 @@ hero:
       text: Get Gabz Subscription
       link: https://fivem.gabzv.com/category/subscription
     - theme: alt
-      text: Interactive Map
+      text: How to Install
+      link: /getting-started
+    - theme: alt
+      text: MLO Map
       link: /mlos/map
     - theme: alt
-      text: Vehicle Showroom
+      text: Vehicles
       link: /vehicles/spawn-codes
 ---
 

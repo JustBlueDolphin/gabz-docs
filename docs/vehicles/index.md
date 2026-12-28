@@ -4,20 +4,21 @@ description: Complete guide to the Gabz FiveM vehicle pack — 119 customer cars
 
 # Vehicles
 
-<ShowcaseBanner compact />
-
 The **Gabz vehicle pack** includes **119** lore-friendly cars across 14 classes, all using the `gb` spawn code prefix, complete with custom engine audio (`gb_vehicles_audio`), custom rims (`gb_wheels`), and **97** livery-ready models.
 
 ::: info Emergency vehicles are a separate Gabz pack
 The **32** police, EMS, and fire vehicles (`gbpol…`, `gbems…`, `gbfirevoyager`) belong to Gabz's separate emergency pack, even though `vehicle_spawn_names.txt` lists them. Browse both in the [Visual Showroom & Spawn Codes](./spawn-codes).
 :::
 
-## Tools & Guides
+## Setup Order & Guides
 
-- **[Visual Showroom & Spawn Codes](./spawn-codes)** — browse all 151 vehicle renders visually, filter by class or livery support, and 1-click copy spawn codes or `/car` commands
-- **[Framework Setup & Exporter](./dealership)** — customize economy pricing and export ready-to-import files for Qbox, ESX Legacy, QBCore, vMenu, or JSON
-- **[Add-on Liveries](./liveries)** — paint and build custom `.yft` liveries for 97 Gabz cars with YFT Livery Maker
-- **[Vehicle Issues](/issues/vehicles)** — fix missing sound, missing wheels, `NULL` names, and modkit ID conflicts
+Follow these in order to get Gabz vehicles running on your server:
+
+1. **[How to Install & Update](./install)** — Keymaster download, `[gbveh]` folder layout, `gb_vehicles_audio` priority, and pool sizes
+2. **[Framework Setup & Exporter](./dealership)** — scale prices for your economy and export files for Qbox, ESX Legacy, QBCore, vMenu, or JSON
+3. **[Visual Showroom & Spawn Codes](./spawn-codes)** — browse all 151 vehicle renders visually and 1-click copy spawn codes or `/car` commands
+4. **[Add-on Liveries](./liveries)** — paint and build custom `.yft` liveries for 97 Gabz cars with YFT Livery Maker
+5. **[Vehicle Issues](/issues/vehicles)** — fix missing sound (including FiveM's add-on audio limit), missing wheels, `NULL` names, and modkit ID conflicts
 
 ## What's in the pack
 

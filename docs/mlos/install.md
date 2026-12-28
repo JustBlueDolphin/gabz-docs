@@ -1,20 +1,78 @@
 ---
-description: First-time installation, safe updating, and quick troubleshooting for Gabz MLO packs on FiveM.
+outline: [2, 3]
+description: First-time installation, folder structure, safe updating, and quick troubleshooting for all 70 Gabz MLO resources on FiveM.
 ---
 
-# Install & Update
+# How to Install Gabz MLOs
 
-## First install
+Install all **70 Gabz MLO resources** cleanly with the right folder layout, load order, pool sizes, and IPL conflict fixes.
 
-1. Subscribe via the [Gabz Subscription on Tebex](https://fivem.gabzv.com/category/subscription) (or browse packs at [fivem.gabzv.com](https://fivem.gabzv.com/)), then download the maps from [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants).
-2. Drop every `cfx-gabz-xxx` folder into `resources/[gabzmaps]`.
-3. Build your exact load order and pool sizes with the [server.cfg Builder](./server-cfg) and paste into `server.cfg`.
-4. If your server runs `bob74_ipl`, apply the [PDM / Bob74 IPL Fix](./pdm-bob74-fix) before starting.
-5. Delete the server's `cache` folder and do a **full server restart**.
+## Requirements
 
-::: danger Don't touch the files inside `cfx-gabz-xxx`
-Never rename, move, or delete files inside a `cfx-gabz-xxx` folder. The maps are protected by FiveM Asset Escrow, and editing or renaming them breaks loading and updates.
+| What | Minimum | Recommended |
+| --- | --- | --- |
+| **FXServer artifact** | **5128** | Latest recommended |
+| **Game build (`sv_enforceGameBuild`)** | **2545** | **3095** or **3258** |
+| **Cfx.re account** | Must own the Gabz package on [Keymaster](https://keymaster.fivem.net/asset-grants) | Active [Gabz Subscription](https://fivem.gabzv.com/category/subscription) |
+
+## 1. Download from Keymaster
+
+1. Subscribe via the [Gabz Subscription on Tebex](https://fivem.gabzv.com/category/subscription) (or purchase standalone maps at [fivem.gabzv.com](https://fivem.gabzv.com/)).
+2. Open [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants) on the **same Cfx.re account** that generated your server's `sv_licenseKey` and download your `cfx-gabz-*` folders.
+
+::: danger Don't touch files inside `cfx-gabz-xxx`
+Never rename, merge, move, or delete anything inside a `cfx-gabz-xxx` folder. The maps are protected by FiveM Asset Escrow, and modifying folder structure breaks loading and updates.
 :::
+
+## 2. Place folders in `resources/[gabzmaps]`
+
+Extract every `cfx-gabz-xxx` folder directly inside a bracketed folder (no extra nested subfolder of the same name):
+
+```text
+resources/
+└── [gabzmaps]/
+    ├── cfx-gabz-mapdata/       # Required FIRST by every Gabz map
+    ├── cfx-gabz-scenarios/     # Optional ped scenario cleanup
+    ├── cfx-gabz-pdprops/       # Required before PDs, Pacific Bank & Townhall
+    ├── cfx-gabz-247/           # Required before cfx-gabz-ottos
+    ├── cfx-gabz-pizzeria/      # Required before cfx-gabz-ottos
+    ├── cfx-gabz-pdm/
+    └── cfx-gabz-...            # Remaining MLOs
+```
+
+## 3. Add load order & pool sizes to `server.cfg`
+
+Use the interactive [server.cfg Builder](./server-cfg) to pick only the MLOs you want and generate an exact, dependency-safe config (or download `gabz.cfg` and add `exec gabz.cfg` to `server.cfg`):
+
+```ini
+# --- Top of server.cfg ---
+sv_enforceGameBuild 3258
+increase_pool_size "TxdStore" 50000
+
+# --- Core & shared dependencies (always first) ---
+ensure cfx-gabz-mapdata
+ensure cfx-gabz-scenarios
+ensure cfx-gabz-pdprops
+ensure cfx-gabz-247
+ensure cfx-gabz-pizzeria
+
+# --- Your selected MLOs ---
+ensure cfx-gabz-mrpd
+ensure cfx-gabz-pillbox
+ensure cfx-gabz-pdm
+# ...
+```
+
+## 4. Apply `bob74_ipl` fix & door locks (if used)
+
+- **Using `bob74_ipl` with Gabz PDM?** Start `ensure bob74_ipl` **before** `cfx-gabz-mapdata` and apply the 3-file [PDM / Bob74 IPL Fix](./pdm-bob74-fix).
+- **Want locked doors?** `cfx-gabz-mapdata/gabz-doorlocks/` ships 66 preset files (817 doors) for `nui_doorlock` and `ox_doorlock`—see [Door Locks](./doorlocks).
+
+## 5. Clear cache, restart & verify
+
+1. Delete the server's `cache` folder.
+2. Perform a **full server restart** (restarting map resources live does not reload collisions or IPLs cleanly).
+3. Join your server and use `/tp` commands from the [Interactive MLO Map](./map) to verify interiors loaded properly.
 
 ## Updating safely
 
@@ -22,7 +80,7 @@ Never rename, move, or delete files inside a `cfx-gabz-xxx` folder. The maps are
 2. Delete the server's `cache` folder.
 3. Download a fresh copy from [Keymaster](https://keymaster.fivem.net/asset-grants).
 4. Re-check your `server.cfg` with the [server.cfg Builder](./server-cfg) to include any newly added maps.
-5. Do a full server restart.
+5. Perform a **full server restart**.
 
 ## Quick troubleshooting
 

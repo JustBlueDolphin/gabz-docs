@@ -56,18 +56,18 @@ export default defineConfig({
     logo: '/images/gabz-icon.png',
     siteTitle: 'Gabz Docs',
     nav: [
-      { text: 'Quick Start', link: '/getting-started' },
+      { text: 'How to Install', link: '/getting-started' },
       {
         text: 'MLOs',
         activeMatch: '^/mlos/',
         items: [
-          { text: 'MLO Overview', link: '/mlos/' },
+          { text: '1. Overview', link: '/mlos/' },
+          { text: '2. How to Install MLOs', link: '/mlos/install' },
+          { text: '3. server.cfg Builder', link: '/mlos/server-cfg' },
+          { text: '4. PDM / Bob74 IPL Fix', link: '/mlos/pdm-bob74-fix' },
+          { text: '5. Door Locks (nui & ox)', link: '/mlos/doorlocks' },
           { text: 'Interactive MLO Map', link: '/mlos/map' },
-          { text: 'server.cfg Builder', link: '/mlos/server-cfg' },
           { text: 'All 70 MLOs', link: '/mlos/list' },
-          { text: 'Install & Update', link: '/mlos/install' },
-          { text: 'Door Locks (nui & ox)', link: '/mlos/doorlocks' },
-          { text: 'PDM / Bob74 IPL Fix', link: '/mlos/pdm-bob74-fix' },
           { text: 'MLO Conflicts', link: '/mlos/conflicts' }
         ]
       },
@@ -75,9 +75,10 @@ export default defineConfig({
         text: 'Vehicles',
         activeMatch: '^/vehicles/',
         items: [
-          { text: 'Vehicle Overview', link: '/vehicles/' },
+          { text: '1. Overview', link: '/vehicles/' },
+          { text: '2. How to Install Vehicles', link: '/vehicles/install' },
+          { text: '3. Framework Exporter', link: '/vehicles/dealership' },
           { text: 'Showroom & Spawn Codes', link: '/vehicles/spawn-codes' },
-          { text: 'Framework Exporter', link: '/vehicles/dealership' },
           { text: 'Add-on Liveries', link: '/vehicles/liveries' }
         ]
       },
@@ -87,33 +88,41 @@ export default defineConfig({
     sidebar: {
       '/getting-started': [
         {
-          text: 'Getting Started',
+          text: 'How to Install',
           items: [
-            { text: 'Quick Start Guide', link: '/getting-started' },
-            { text: 'Interactive MLO Map', link: '/mlos/map' },
+            { text: 'Full Install Guide (MLOs + Vehicles)', link: '/getting-started' },
+            { text: 'Install Gabz MLOs', link: '/mlos/install' },
+            { text: 'Install Gabz Vehicles', link: '/vehicles/install' }
+          ]
+        },
+        {
+          text: 'Configure & Verify',
+          items: [
             { text: 'server.cfg Builder', link: '/mlos/server-cfg' },
-            { text: 'Vehicle Showroom', link: '/vehicles/spawn-codes' },
+            { text: 'PDM / Bob74 IPL Fix', link: '/mlos/pdm-bob74-fix' },
             { text: 'Framework Exporter', link: '/vehicles/dealership' },
+            { text: 'Interactive MLO Map', link: '/mlos/map' },
+            { text: 'Vehicle Showroom', link: '/vehicles/spawn-codes' },
             { text: 'Error & Crash Finder', link: '/issues/' }
           ]
         }
       ],
       '/mlos/': [
         {
-          text: 'MLO Guides & Tools',
+          text: '1. Setup & Configuration',
           items: [
             { text: 'Overview', link: '/mlos/' },
-            { text: 'Interactive Map', link: '/mlos/map' },
+            { text: 'How to Install & Update', link: '/mlos/install' },
             { text: 'server.cfg Builder', link: '/mlos/server-cfg' },
-            { text: 'All 70 MLOs', link: '/mlos/list' },
-            { text: 'Install & Update', link: '/mlos/install' },
+            { text: 'PDM / Bob74 IPL Fix', link: '/mlos/pdm-bob74-fix' },
             { text: 'Door Locks', link: '/mlos/doorlocks' }
           ]
         },
         {
-          text: 'Fixes & Conflicts',
+          text: '2. Browse & Troubleshoot',
           items: [
-            { text: 'PDM / Bob74 IPL Fix', link: '/mlos/pdm-bob74-fix' },
+            { text: 'Interactive Map', link: '/mlos/map' },
+            { text: 'All 70 MLOs', link: '/mlos/list' },
             { text: 'MLO Conflicts', link: '/mlos/conflicts' },
             { text: 'Common Issues ↗', link: '/issues/' }
           ]
@@ -121,11 +130,17 @@ export default defineConfig({
       ],
       '/vehicles/': [
         {
-          text: 'Vehicles',
+          text: '1. Setup & Dealerships',
           items: [
             { text: 'Overview', link: '/vehicles/' },
+            { text: 'How to Install & Update', link: '/vehicles/install' },
+            { text: 'Framework Setup & Exporter', link: '/vehicles/dealership' }
+          ]
+        },
+        {
+          text: '2. Browse & Customize',
+          items: [
             { text: 'Showroom & Spawn Codes', link: '/vehicles/spawn-codes' },
-            { text: 'Framework Setup & Exporter', link: '/vehicles/dealership' },
             { text: 'Add-on Liveries', link: '/vehicles/liveries' },
             { text: 'Vehicle Issues ↗', link: '/issues/vehicles' }
           ]
