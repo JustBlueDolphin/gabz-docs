@@ -1,4 +1,4 @@
-# ⚠️ MLO Conflicts
+# MLO Conflicts
 
 ## Why conflicts happen with other MLO creators
 

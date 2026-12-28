@@ -2,7 +2,7 @@
 outline: [2, 3]
 ---
 
-# 🖥️ Server Console Errors
+# Server Console Errors
 
 Errors in the server console (txAdmin / FXServer window) and how to fix them. If the *game* crashes instead, see [Game Crashes](./game-crashes). Tip: press <kbd>Ctrl</kbd>+<kbd>K</kbd> and paste part of your error to jump straight here.
 

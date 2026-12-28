@@ -1,6 +1,6 @@
 # Vehicles
 
-The **Gabz vehicle pack**: **108** lore-friendly cars across 14 categories, all with the `gb` spawn code prefix.
+The **Gabz vehicle pack**: **119** lore-friendly cars across 14 categories, all with the `gb` spawn code prefix.
 
 ::: info Emergency vehicles are a separate pack
 The 32 police, EMS and fire vehicles (`gbpol…`, `gbems…`, `gbfirevoyager`) aren't in this pack, even though `vehicle_spawn_names.txt` lists them.
@@ -31,7 +31,7 @@ Each car resource also includes:
 
 ## Install
 
-1. Download the pack from [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants).
+1. Purchase the pack from the [Gabz Tebex store](https://gabzv.com) and download it from [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants).
 2. Put all 6 folders in one category folder, e.g. `resources/[gbveh]`.
 3. Add it to `server.cfg`:
 

@@ -1,4 +1,4 @@
-# 📊 Pool Sizes
+# Pool Sizes
 
 Every pool FiveM lets you raise with `increase_pool_size`, and the **maximum** for each. Values above the max are ignored. The server prints a warning, and the crash keeps happening.
 

@@ -1,13 +1,15 @@
 """Build the per-framework Gabz vehicle files served from docs/public/downloads/.
 
-Usage: python scripts/gen-vehicle-data.py "<path to [gbveh]>"
-Names, brands, categories and prices come from docs/vehicles/spawn-codes.md;
-vehicle types come from the pack's vehicles.meta files.
+Usage:
+  python scripts/gen-vehicle-data.py                  # reuse types from existing gabz_vehicles.json
+  python scripts/gen-vehicle-data.py "<path to [gbveh]>"  # read types from the pack's vehicles.meta
+
+Names, brands, categories and prices come from docs/vehicles/spawn-codes.md.
 """
+import argparse
 import json
 import os
 import re
-import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "public", "downloads")
@@ -31,14 +33,22 @@ def read_cars():
     cars = []
     for section in re.split(r"^## ", md, flags=re.M)[1:]:
         heading = section.splitlines()[0].strip()
+        if heading not in CATEGORY:
+            continue
         for code, brand, name, price in re.findall(
-                r"^\|\s*(gb[a-z0-9]+)\s*\|\s*([^|]*?)\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*\$([\d,]+)\s*\|", section, re.M):
-            cars.append({"model": code, "name": name, "brand": brand,
-                         "price": int(price.replace(",", "")), "category": CATEGORY[heading]})
+                r"^\|\s*`?(gb[a-z0-9]+)`?\s*\|\s*([^|]*?)\s*\|\s*([^|]+?)\s*\|\s*\$([\d,]+)\s*\|",
+                section, re.M):
+            cars.append({
+                "model": code,
+                "name": name,
+                "brand": brand,
+                "price": int(price.replace(",", "")),
+                "category": CATEGORY[heading],
+            })
     return cars
 
 
-def read_types(pack):
+def read_types_from_pack(pack):
     types = {}
     for dirpath, _, files in os.walk(pack):
         if "vehicles.meta" in files:
@@ -50,6 +60,14 @@ def read_types(pack):
     return types
 
 
+def read_types_from_json():
+    path = os.path.join(OUT, "gabz_vehicles.json")
+    if not os.path.exists(path):
+        raise SystemExit(f"No existing {path} found. Pass the path to [gbveh] to read vehicles.meta.")
+    data = json.load(open(path, encoding="utf-8"))
+    return {c["model"]: c.get("type", "automobile") for c in data}
+
+
 def lua_str(s):
     return "'" + s.replace("\\", "\\\\").replace("'", "\\'") + "'"
 
@@ -59,23 +77,41 @@ def sql_str(s):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Generate per-framework Gabz vehicle files.")
+    parser.add_argument(
+        "pack",
+        nargs="?",
+        help="Optional path to the [gbveh] pack folder to read vehicle types from vehicles.meta. "
+             "Omit to reuse types from docs/public/downloads/gabz_vehicles.json.",
+    )
+    args = parser.parse_args()
+
     all_cars = read_cars()
-    types = read_types(sys.argv[1])
+    assert all_cars, "no vehicles parsed from docs/vehicles/spawn-codes.md"
     assert len(all_cars) == len({c["model"] for c in all_cars}), "duplicate spawn codes"
+
+    types = read_types_from_pack(args.pack) if args.pack else read_types_from_json()
+
     # Emergency cars are listed in spawn-codes.md but ship in Gabz's separate emergency pack
-    missing = [c for c in all_cars if c["model"] not in types]
-    assert all(c["category"] == "emergency" for c in missing), [c["model"] for c in missing if c["category"] != "emergency"]
-    cars = [c for c in all_cars if c["model"] in types]
+    if args.pack:
+        missing = [c for c in all_cars if c["model"] not in types]
+        non_emergency_missing = [c["model"] for c in missing if c["category"] != "emergency"]
+        assert not non_emergency_missing, f"non-emergency cars missing types: {non_emergency_missing}"
+        cars = [c for c in all_cars if c["model"] in types]
+    else:
+        missing = [c for c in all_cars if c["category"] == "emergency"]
+        cars = [c for c in all_cars if c["category"] != "emergency"]
+
     print(f"skipped {len(missing)} emergency cars not in the pack")
     for c in cars:
-        c["type"] = types[c["model"]]
+        c["type"] = types.get(c["model"], "automobile")
     os.makedirs(OUT, exist_ok=True)
 
     def write(name, text):
         with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(text)
 
-    head = "-- Gabz vehicles ({} cars). Generated from the customer pack.\n".format(len(cars))
+    head = f"-- Gabz vehicles ({len(cars)} cars). Generated from the customer pack.\n"
 
     # Qbox: entries for the table returned by qbx_core/shared/vehicles.lua
     write("qbox_vehicles.lua", head + "-- Paste inside the `return { ... }` table in qbx_core/shared/vehicles.lua\n" + "".join(
@@ -90,7 +126,7 @@ def main():
 
     # ESX Legacy: esx_vehicleshop tables (both have primary keys, so re-running is safe)
     used = sorted({c["category"] for c in cars})
-    write("esx_vehicles.sql", head.replace("--", "--", 1) +
+    write("esx_vehicles.sql", head +
           "-- Import into your ESX database (esx_vehicleshop).\n\n"
           "INSERT IGNORE INTO `vehicle_categories` (`name`, `label`) VALUES\n" +
           ",\n".join(f"({sql_str(k)}, {sql_str(LABEL[k])})" for k in used) + ";\n\n"

@@ -1,4 +1,4 @@
-# 🎨 Add-on Liveries
+# Add-on Liveries
 
 Add your own liveries to Gabz cars with **[YFT Livery Maker](https://github.com/JustBlueDolphin/YftLiveryMaker)**, a free Windows tool. Pick the car, drop in your artwork and click **Make liveries**. It writes the livery `.yft` files and the texture (DXT5, 10 mipmaps), and adds the `carcols.meta` and `vehicle_names.lua` entries so the livery shows up in the mod shop.
 
@@ -58,6 +58,8 @@ These 97 cars ship with livery `.yft` files, so the tool can add to them. The ot
 <details>
 <summary>Show all 97 cars</summary>
 
+<TableFilter placeholder="Filter 97 cars by name, spawn code, or resource...">
+
 | Car | Spawn code | Resource | Liveries included |
 | --- | --- | --- | ---: |
 | 811 S2 | `gb811s2` | `gb_vehicles_a_to_m` | 25 |
@@ -95,7 +97,7 @@ These 97 cars ship with livery `.yft` files, so the tool can add to them. The ot
 | Emerus SB1 | `gbemerussb1` | `gb_vehicles_a_to_m` | 6 |
 | Eon | `gbeon` | `gb_vehicles_a_to_m` | 14 |
 | Gresley STX | `gbgresleystx` | `gb_vehicles_a_to_m` | 41 |
-| Grotti Cheetah S | `gbcheetahs` | `gb_vehicles_a_to_m` | 6 |
+| Cheetah S | `gbcheetahs` | `gb_vehicles_a_to_m` | 6 |
 | Hades | `gbhades` | `gb_vehicles_a_to_m2` | 10 |
 | Harmann | `gbharmann` | `gb_vehicles_a_to_m2` | 7 |
 | Hedra | `gbhedra` | `gb_vehicles_a_to_m2` | 10 |
@@ -157,6 +159,8 @@ These 97 cars ship with livery `.yft` files, so the tool can add to them. The ot
 | Zeitgeist | `gbzeitgeist` | `gb_vehicles_n_to_z2` | 10 |
 | Zero | `gbzero` | `gb_vehicles_n_to_z2` | 14 |
 | ZR350 | `gbzr350` | `gb_vehicles_n_to_z2` | 17 |
+
+</TableFilter>
 </details>
 
 ## Troubleshooting

@@ -1,0 +1,2468 @@
+[
+  {
+    "id": "247-1",
+    "resource": "cfx-gabz-247",
+    "name": "247 #1",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 27.8,
+    "y": -1349.2,
+    "z": 29.6,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-2",
+    "resource": "cfx-gabz-247",
+    "name": "247 #2",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 375.3,
+    "y": 323.8,
+    "z": 103.7,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-3",
+    "resource": "cfx-gabz-247",
+    "name": "247 #3",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -3240.1,
+    "y": 1003.2,
+    "z": 13.0,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-4",
+    "resource": "cfx-gabz-247",
+    "name": "247 #4",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -3038.2,
+    "y": 588.3,
+    "z": 8.1,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-5",
+    "resource": "cfx-gabz-247",
+    "name": "247 #5",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 2681.3,
+    "y": 3281.4,
+    "z": 55.4,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-6",
+    "resource": "cfx-gabz-247",
+    "name": "247 #6",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 1963.9,
+    "y": 3740.1,
+    "z": 32.5,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-7",
+    "resource": "cfx-gabz-247",
+    "name": "247 #7",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 1730.0,
+    "y": 6412.1,
+    "z": 35.2,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-8",
+    "resource": "cfx-gabz-247",
+    "name": "247 #8",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 2559.2,
+    "y": 384.1,
+    "z": 108.8,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "247-9",
+    "resource": "cfx-gabz-247",
+    "name": "247 #9",
+    "baseName": "247",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 163.4,
+    "y": 6636.1,
+    "z": 31.8,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (247.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "altruists",
+    "resource": "cfx-gabz-altruists",
+    "name": "Altruists",
+    "baseName": "Altruists",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": -1111.6,
+    "y": 4938.3,
+    "z": 218.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (altruist.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-1",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #1",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 16.1,
+    "y": -1114.6,
+    "z": 29.9,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-2",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #2",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 813.2,
+    "y": -2148.3,
+    "z": 29.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-3",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #3",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 244.7,
+    "y": -44.1,
+    "z": 70.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-4",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #4",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1112.1,
+    "y": 2691.5,
+    "z": 18.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-5",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #5",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -3164.8,
+    "y": 1081.4,
+    "z": 21.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-6",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #6",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -662.6,
+    "y": -944.3,
+    "z": 22.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-7",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #7",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 845.4,
+    "y": -1024.5,
+    "z": 28.3,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-8",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #8",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 2568.3,
+    "y": 303.4,
+    "z": 108.9,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-9",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #9",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1313.8,
+    "y": -389.1,
+    "z": 36.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-10",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #10",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 1699.9,
+    "y": 3753.4,
+    "z": 34.9,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ammunation-11",
+    "resource": "cfx-gabz-ammunation",
+    "name": "Ammu-Nation #11",
+    "baseName": "Ammu-Nation",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -326.1,
+    "y": 6075.3,
+    "z": 31.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ammunation.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "arcade",
+    "resource": "cfx-gabz-arcade",
+    "name": "Arcade",
+    "baseName": "Arcade",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "x": -1652.3,
+    "y": -1082.4,
+    "z": 12.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (arcade.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "atom",
+    "resource": "cfx-gabz-atom",
+    "name": "Up n Atom",
+    "baseName": "Up n Atom",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": 82.8,
+    "y": 275.0,
+    "z": 110.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (upnatom.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "aztecas",
+    "resource": "cfx-gabz-aztecas",
+    "name": "Aztecas",
+    "baseName": "Aztecas",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": 493.1,
+    "y": -1541.8,
+    "z": 29.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (aztecas.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "bahama",
+    "resource": "cfx-gabz-bahama",
+    "name": "Bahama Mamas",
+    "baseName": "Bahama Mamas",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": -1387.0,
+    "y": -586.7,
+    "z": 30.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (bahama.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ballas",
+    "resource": "cfx-gabz-ballas",
+    "name": "Ballas",
+    "baseName": "Ballas",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": -1.9,
+    "y": -1808.8,
+    "z": 25.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ballas.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "barber-1",
+    "resource": "cfx-gabz-barber",
+    "name": "Barber #1",
+    "baseName": "Barber",
+    "version": "1.0.3",
+    "category": "Shops & Services",
+    "x": 132.6,
+    "y": -1711.0,
+    "z": 29.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (barber.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "barber-2",
+    "resource": "cfx-gabz-barber",
+    "name": "Barber #2",
+    "baseName": "Barber",
+    "version": "1.0.3",
+    "category": "Shops & Services",
+    "x": 1207.9,
+    "y": -470.0,
+    "z": 66.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (barber.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "barber-3",
+    "resource": "cfx-gabz-barber",
+    "name": "Barber #3",
+    "baseName": "Barber",
+    "version": "1.0.3",
+    "category": "Shops & Services",
+    "x": -280.8,
+    "y": 6232.8,
+    "z": 31.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (barber.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "barber-4",
+    "resource": "cfx-gabz-barber",
+    "name": "Barber #4",
+    "baseName": "Barber",
+    "version": "1.0.3",
+    "category": "Shops & Services",
+    "x": 1933.0,
+    "y": 3725.2,
+    "z": 33.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (barber.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "barber-5",
+    "resource": "cfx-gabz-barber",
+    "name": "Barber #5",
+    "baseName": "Barber",
+    "version": "1.0.3",
+    "category": "Shops & Services",
+    "x": -1287.9,
+    "y": -1115.7,
+    "z": 7.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (barber.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "barber-6",
+    "resource": "cfx-gabz-barber",
+    "name": "Barber #6",
+    "baseName": "Barber",
+    "version": "1.0.3",
+    "category": "Shops & Services",
+    "x": -29.9,
+    "y": -148.2,
+    "z": 57.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (barber.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "beanmachine",
+    "resource": "cfx-gabz-beanmachine",
+    "name": "Bean Machine",
+    "baseName": "Bean Machine",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": 128.2,
+    "y": -1029.5,
+    "z": 29.3,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (beanmachine.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "bennys",
+    "resource": "cfx-gabz-bennys",
+    "name": "Bennys",
+    "baseName": "Bennys",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": -230.8,
+    "y": -1327.0,
+    "z": 30.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (bennys.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "binco-1",
+    "resource": "cfx-gabz-binco",
+    "name": "Binco #1",
+    "baseName": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 1196.8,
+    "y": 2703.2,
+    "z": 38.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (binco.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "binco-2",
+    "resource": "cfx-gabz-binco",
+    "name": "Binco #2",
+    "baseName": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 82.4,
+    "y": -1390.5,
+    "z": 29.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (binco.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "binco-3",
+    "resource": "cfx-gabz-binco",
+    "name": "Binco #3",
+    "baseName": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -818.8,
+    "y": -1079.5,
+    "z": 11.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (binco.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "binco-4",
+    "resource": "cfx-gabz-binco",
+    "name": "Binco #4",
+    "baseName": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 418.6,
+    "y": -808.7,
+    "z": 29.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (binco.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "binco-5",
+    "resource": "cfx-gabz-binco",
+    "name": "Binco #5",
+    "baseName": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 1687.0,
+    "y": 4821.7,
+    "z": 42.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (binco.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "binco-6",
+    "resource": "cfx-gabz-binco",
+    "name": "Binco #6",
+    "baseName": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1.7,
+    "y": 6515.9,
+    "z": 32.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (binco.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "binco-7",
+    "resource": "cfx-gabz-binco",
+    "name": "Binco #7",
+    "baseName": "Binco",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1096.7,
+    "y": 2705.5,
+    "z": 19.3,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (binco.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "bobcat",
+    "resource": "cfx-gabz-bobcat",
+    "name": "Bobcat",
+    "baseName": "Bobcat",
+    "version": "1.0.2",
+    "category": "Banks & Heists",
+    "x": 914.6,
+    "y": -2123.1,
+    "z": 31.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (bobcat.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "bowling",
+    "resource": "cfx-gabz-bowling",
+    "name": "Bowling",
+    "baseName": "Bowling",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "x": 758.5,
+    "y": -777.3,
+    "z": 26.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (bowling.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "burgershot",
+    "resource": "cfx-gabz-burgershot",
+    "name": "Burgershot",
+    "baseName": "Burgershot",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": -1183.4,
+    "y": -885.6,
+    "z": 13.9,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (burgershot.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "carmeet",
+    "resource": "cfx-gabz-carmeet",
+    "name": "Tuner Car Meet",
+    "baseName": "Tuner Car Meet",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": 950.8,
+    "y": -1698.2,
+    "z": 31.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (carmeet.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "casino",
+    "resource": "cfx-gabz-casino",
+    "name": "Casino",
+    "baseName": "Casino",
+    "version": "1.0.0",
+    "category": "Leisure & Housing",
+    "x": 958.1,
+    "y": 34.0,
+    "z": 72.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (casino.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "catcafe",
+    "resource": "cfx-gabz-catcafe",
+    "name": "CatCafe",
+    "baseName": "CatCafe",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": -580.4,
+    "y": -1069.6,
+    "z": 22.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (catcafe.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "davispd",
+    "resource": "cfx-gabz-davispd",
+    "name": "Davis PD",
+    "baseName": "Davis PD",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 379.8,
+    "y": -1592.6,
+    "z": 30.2,
+    "notes": "Needs `cfx-gabz-pdprops`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (davispd.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "Requires pdprops",
+        "href": "/mlos/server-cfg"
+      }
+    ]
+  },
+  {
+    "id": "diner",
+    "resource": "cfx-gabz-diner",
+    "name": "Diner",
+    "baseName": "Diner",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": 1595.5,
+    "y": 6451.9,
+    "z": 25.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (diner.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "esbltd",
+    "resource": "cfx-gabz-esbltd",
+    "name": "ESB Ltd",
+    "baseName": "ESB Ltd",
+    "version": "1.0.0",
+    "category": "Shops & Services",
+    "x": -52.0,
+    "y": -1757.4,
+    "z": 29.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (esbltd.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "families",
+    "resource": "cfx-gabz-families",
+    "name": "Families",
+    "baseName": "Families",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": -152.0,
+    "y": -1622.6,
+    "z": 33.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (families.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "firedept",
+    "resource": "cfx-gabz-firedept",
+    "name": "Fire Department",
+    "baseName": "Fire Department",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 1204.8,
+    "y": -1463.5,
+    "z": 35.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (firedept.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "fleeca-1",
+    "resource": "cfx-gabz-fleeca",
+    "name": "Fleeca #1",
+    "baseName": "Fleeca",
+    "version": "1.0.0",
+    "category": "Banks & Heists",
+    "x": 314.0,
+    "y": -275.6,
+    "z": 54.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (fleeca.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "fleeca-2",
+    "resource": "cfx-gabz-fleeca",
+    "name": "Fleeca #2",
+    "baseName": "Fleeca",
+    "version": "1.0.0",
+    "category": "Banks & Heists",
+    "x": 1176.5,
+    "y": 2703.6,
+    "z": 38.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (fleeca.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "fleeca-3",
+    "resource": "cfx-gabz-fleeca",
+    "name": "Fleeca #3",
+    "baseName": "Fleeca",
+    "version": "1.0.0",
+    "category": "Banks & Heists",
+    "x": 149.6,
+    "y": -1037.2,
+    "z": 29.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (fleeca.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "fleeca-4",
+    "resource": "cfx-gabz-fleeca",
+    "name": "Fleeca #4",
+    "baseName": "Fleeca",
+    "version": "1.0.0",
+    "category": "Banks & Heists",
+    "x": -1215.4,
+    "y": -328.5,
+    "z": 38.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (fleeca.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "fleeca-5",
+    "resource": "cfx-gabz-fleeca",
+    "name": "Fleeca #5",
+    "baseName": "Fleeca",
+    "version": "1.0.0",
+    "category": "Banks & Heists",
+    "x": -351.3,
+    "y": -46.4,
+    "z": 49.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (fleeca.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "fleeca-6",
+    "resource": "cfx-gabz-fleeca",
+    "name": "Fleeca #6",
+    "baseName": "Fleeca",
+    "version": "1.0.0",
+    "category": "Banks & Heists",
+    "x": -2965.8,
+    "y": 481.6,
+    "z": 16.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (fleeca.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "harmony",
+    "resource": "cfx-gabz-harmony",
+    "name": "Harmony",
+    "baseName": "Harmony",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": 1174.7,
+    "y": 2645.2,
+    "z": 38.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (harmony.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "haters",
+    "resource": "cfx-gabz-haters",
+    "name": "Haters",
+    "baseName": "Haters",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1118.6,
+    "y": -1440.7,
+    "z": 4.3,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (haters.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "hayes",
+    "resource": "cfx-gabz-hayes",
+    "name": "Hayes",
+    "baseName": "Hayes",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": -1434.2,
+    "y": -448.6,
+    "z": 36.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (hayes.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "hornys",
+    "resource": "cfx-gabz-hornys",
+    "name": "Hornys",
+    "baseName": "Hornys",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": 1243.0,
+    "y": -366.6,
+    "z": 69.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (hornys.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "import",
+    "resource": "cfx-gabz-import",
+    "name": "Import",
+    "baseName": "Import",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": 945.9,
+    "y": -985.6,
+    "z": 41.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (import.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "impound",
+    "resource": "cfx-gabz-impound",
+    "name": "Impound",
+    "baseName": "Impound",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": -187.1,
+    "y": -1162.3,
+    "z": 23.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (impound.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "koi",
+    "resource": "cfx-gabz-koi",
+    "name": "Koi",
+    "baseName": "Koi",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": -1040.8,
+    "y": -1476.5,
+    "z": 5.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (koi.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "lamesapd",
+    "resource": "cfx-gabz-lamesapd",
+    "name": "LaMesa PD",
+    "baseName": "LaMesa PD",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 828.0,
+    "y": -1288.8,
+    "z": 28.4,
+    "notes": "Needs `cfx-gabz-pdprops`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (lamesapd.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "Requires pdprops",
+        "href": "/mlos/server-cfg"
+      }
+    ]
+  },
+  {
+    "id": "lost",
+    "resource": "cfx-gabz-lost",
+    "name": "Lost",
+    "baseName": "Lost",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": 956.5,
+    "y": -137.8,
+    "z": 73.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (lost.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "lostsc",
+    "resource": "cfx-gabz-lostsc",
+    "name": "Lost Slab City",
+    "baseName": "Lost Slab City",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": 99.6,
+    "y": 3615.9,
+    "z": 40.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (lostsc.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "lscustoms",
+    "resource": "cfx-gabz-lscustoms",
+    "name": "LSCustoms",
+    "baseName": "LSCustoms",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": 723.1,
+    "y": -1088.8,
+    "z": 23.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (lscustoms.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "marabunta",
+    "resource": "cfx-gabz-marabunta",
+    "name": "Marabunta",
+    "baseName": "Marabunta",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": 1250.2,
+    "y": -1583.8,
+    "z": 54.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (marabunta.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "mba",
+    "resource": "cfx-gabz-mba",
+    "name": "Maze Bank Arena",
+    "baseName": "Maze Bank Arena",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "x": -282.6,
+    "y": -1924.8,
+    "z": 30.3,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (mazebank_arena.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "mirrorpark1",
+    "resource": "cfx-gabz-mirrorpark1",
+    "name": "Mirror Park 1",
+    "baseName": "Mirror Park 1",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "x": 978.5,
+    "y": -716.1,
+    "z": 58.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (mirrorpark1.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "mirrorpark2",
+    "resource": "cfx-gabz-mirrorpark2",
+    "name": "Mirror Park 2",
+    "baseName": "Mirror Park 2",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "x": 943.4,
+    "y": -652.6,
+    "z": 58.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (mirrorpark2.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "mrpd",
+    "resource": "cfx-gabz-mrpd",
+    "name": "MRPD",
+    "baseName": "MRPD",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 434.7,
+    "y": -983.1,
+    "z": 30.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (mrpd.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ottos",
+    "resource": "cfx-gabz-ottos",
+    "name": "Ottos",
+    "baseName": "Ottos",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": 823.8,
+    "y": -805.6,
+    "z": 27.4,
+    "notes": "Needs `cfx-gabz-247` and `cfx-gabz-pizzeria`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ottos.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "server.cfg Order",
+        "href": "/mlos/server-cfg"
+      }
+    ]
+  },
+  {
+    "id": "pacificbank",
+    "resource": "cfx-gabz-pacificbank",
+    "name": "Pacific Bank",
+    "baseName": "Pacific Bank",
+    "version": "1.0.2",
+    "category": "Banks & Heists",
+    "x": 231.5,
+    "y": 216.5,
+    "z": 106.4,
+    "notes": "Needs `cfx-gabz-pdprops`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (pacificbank.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "Requires pdprops",
+        "href": "/mlos/server-cfg"
+      }
+    ]
+  },
+  {
+    "id": "paletobank",
+    "resource": "cfx-gabz-paletobank",
+    "name": "Paleto Bank",
+    "baseName": "Paleto Bank",
+    "version": "1.0.2",
+    "category": "Banks & Heists",
+    "x": -110.6,
+    "y": 6462.0,
+    "z": 31.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (paletobank.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "paletocamp",
+    "resource": "cfx-gabz-paletocamp",
+    "name": "PaletoCamp",
+    "baseName": "PaletoCamp",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": 1432.4,
+    "y": 6338.2,
+    "z": 24.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (paletocamp.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "paletoliquor",
+    "resource": "cfx-gabz-paletoliquor",
+    "name": "Paleto Liquor",
+    "baseName": "Paleto Liquor",
+    "version": "1.0.0",
+    "category": "Shops & Services",
+    "x": -156.9,
+    "y": 6327.2,
+    "z": 31.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (paletoliquor.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "paletopd",
+    "resource": "cfx-gabz-paletopd",
+    "name": "Paleto Sheriff",
+    "baseName": "Paleto Sheriff",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": -438.6,
+    "y": 6014.4,
+    "z": 32.3,
+    "notes": "Needs `cfx-gabz-pdprops`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (paletopd.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "Requires pdprops",
+        "href": "/mlos/server-cfg"
+      }
+    ]
+  },
+  {
+    "id": "parkranger",
+    "resource": "cfx-gabz-parkranger",
+    "name": "Park Ranger",
+    "baseName": "Park Ranger",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 387.8,
+    "y": 792.9,
+    "z": 187.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (parkranger.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "pdm",
+    "resource": "cfx-gabz-pdm",
+    "name": "PDM",
+    "baseName": "PDM",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": -56.0,
+    "y": -1088.1,
+    "z": 27.6,
+    "notes": "Conflicts with bob74_ipl. See the fix",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (pdm.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "PDM / Bob74 IPL Fix",
+        "href": "/mlos/pdm-bob74-fix"
+      }
+    ]
+  },
+  {
+    "id": "pearls",
+    "resource": "cfx-gabz-pearls",
+    "name": "Pearls",
+    "baseName": "Pearls",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": -1818.0,
+    "y": -1193.7,
+    "z": 14.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (pearls.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "pillbox",
+    "resource": "cfx-gabz-pillbox",
+    "name": "Pillbox",
+    "baseName": "Pillbox",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 313.5,
+    "y": -595.5,
+    "z": 43.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (pillbox.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "pinkcage",
+    "resource": "cfx-gabz-pinkcage",
+    "name": "Pinkcage",
+    "baseName": "Pinkcage",
+    "version": "1.0.2",
+    "category": "Leisure & Housing",
+    "x": 306.8,
+    "y": -213.7,
+    "z": 54.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (pinkcage.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "pizzeria",
+    "resource": "cfx-gabz-pizzeria",
+    "name": "Pizzeria",
+    "baseName": "Pizzeria",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": 794.3,
+    "y": -759.4,
+    "z": 27.0,
+    "notes": "Required by `cfx-gabz-ottos`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (pizzeria.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ponsonbys-1",
+    "resource": "cfx-gabz-ponsonbys",
+    "name": "Ponsonbys #1",
+    "baseName": "Ponsonbys",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -157.1,
+    "y": -306.4,
+    "z": 40.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ponsonbys.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ponsonbys-2",
+    "resource": "cfx-gabz-ponsonbys",
+    "name": "Ponsonbys #2",
+    "baseName": "Ponsonbys",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -716.6,
+    "y": -155.4,
+    "z": 37.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ponsonbys.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "ponsonbys-3",
+    "resource": "cfx-gabz-ponsonbys",
+    "name": "Ponsonbys #3",
+    "baseName": "Ponsonbys",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1454.8,
+    "y": -231.8,
+    "z": 50.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (ponsonbys.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "prison",
+    "resource": "cfx-gabz-prison",
+    "name": "Prison",
+    "baseName": "Prison",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 1844.9,
+    "y": 2604.8,
+    "z": 44.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (prison.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "records",
+    "resource": "cfx-gabz-records",
+    "name": "Records",
+    "baseName": "Records",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -826.4,
+    "y": -700.9,
+    "z": 28.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (records.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "sandypd",
+    "resource": "cfx-gabz-sandypd",
+    "name": "Sandy Sheriff",
+    "baseName": "Sandy Sheriff",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": 1835.1,
+    "y": 3673.4,
+    "z": 34.3,
+    "notes": "Needs `cfx-gabz-pdprops`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (sandypd.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "Requires pdprops",
+        "href": "/mlos/server-cfg"
+      }
+    ]
+  },
+  {
+    "id": "studio",
+    "resource": "cfx-gabz-studio",
+    "name": "Record A Studio",
+    "baseName": "Record A Studio",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 473.0,
+    "y": -103.8,
+    "z": 63.3,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (studio.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "suburban-1",
+    "resource": "cfx-gabz-suburban",
+    "name": "SubUrban #1",
+    "baseName": "SubUrban",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 127.8,
+    "y": -211.8,
+    "z": 55.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (suburban.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "suburban-2",
+    "resource": "cfx-gabz-suburban",
+    "name": "SubUrban #2",
+    "baseName": "SubUrban",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 617.3,
+    "y": 2751.0,
+    "z": 42.8,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (suburban.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "suburban-3",
+    "resource": "cfx-gabz-suburban",
+    "name": "SubUrban #3",
+    "baseName": "SubUrban",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1201.5,
+    "y": -776.9,
+    "z": 18.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (suburban.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "suburban-4",
+    "resource": "cfx-gabz-suburban",
+    "name": "SubUrban #4",
+    "baseName": "SubUrban",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -3167.7,
+    "y": 1055.6,
+    "z": 21.5,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (suburban.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "tattoo-1",
+    "resource": "cfx-gabz-tattoo",
+    "name": "Tattoo #1",
+    "baseName": "Tattoo",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 321.8,
+    "y": 178.4,
+    "z": 103.7,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (tattoo.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "tattoo-2",
+    "resource": "cfx-gabz-tattoo",
+    "name": "Tattoo #2",
+    "baseName": "Tattoo",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 1321.3,
+    "y": -1650.6,
+    "z": 52.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (tattoo.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "tattoo-3",
+    "resource": "cfx-gabz-tattoo",
+    "name": "Tattoo #3",
+    "baseName": "Tattoo",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1155.5,
+    "y": -1424.0,
+    "z": 5.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (tattoo.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "tattoo-4",
+    "resource": "cfx-gabz-tattoo",
+    "name": "Tattoo #4",
+    "baseName": "Tattoo",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -3167.8,
+    "y": 1074.9,
+    "z": 20.9,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (tattoo.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "tattoo-5",
+    "resource": "cfx-gabz-tattoo",
+    "name": "Tattoo #5",
+    "baseName": "Tattoo",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": 1859.9,
+    "y": 3749.8,
+    "z": 33.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (tattoo.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "tattoo-6",
+    "resource": "cfx-gabz-tattoo",
+    "name": "Tattoo #6",
+    "baseName": "Tattoo",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -289.2,
+    "y": 6199.1,
+    "z": 31.6,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (tattoo.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "townhall",
+    "resource": "cfx-gabz-townhall",
+    "name": "Townhall",
+    "baseName": "Townhall",
+    "version": "1.0.2",
+    "category": "Police & Civic",
+    "x": -544.6,
+    "y": -202.8,
+    "z": 38.4,
+    "notes": "Needs `cfx-gabz-pdprops`",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (townhall.lua)",
+        "href": "/mlos/doorlocks"
+      },
+      {
+        "label": "Requires pdprops",
+        "href": "/mlos/server-cfg"
+      }
+    ]
+  },
+  {
+    "id": "triads",
+    "resource": "cfx-gabz-triads",
+    "name": "Triads",
+    "baseName": "Triads",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": -637.4,
+    "y": -1249.2,
+    "z": 11.9,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (triads.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "tuners",
+    "resource": "cfx-gabz-tuners",
+    "name": "Tuners",
+    "baseName": "Tuners",
+    "version": "1.0.2",
+    "category": "Mechanics & Cars",
+    "x": 154.9,
+    "y": -3017.3,
+    "z": 7.2,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (tunershop.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "vagos",
+    "resource": "cfx-gabz-vagos",
+    "name": "Vagos",
+    "baseName": "Vagos",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": 324.7,
+    "y": -1991.1,
+    "z": 24.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (vagos.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "vbmarket",
+    "resource": "cfx-gabz-vbmarket",
+    "name": "Vespucci Beach Market",
+    "baseName": "Vespucci Beach Market",
+    "version": "1.0.2",
+    "category": "Shops & Services",
+    "x": -1200.0,
+    "y": -1480.0,
+    "z": 4.0,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      }
+    ]
+  },
+  {
+    "id": "vu",
+    "resource": "cfx-gabz-vu",
+    "name": "Vanilla Unicorn",
+    "baseName": "Vanilla Unicorn",
+    "version": "1.0.2",
+    "category": "Food & Nightlife",
+    "x": 128.0,
+    "y": -1298.5,
+    "z": 29.4,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (vu.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "weedcamp",
+    "resource": "cfx-gabz-weedcamp",
+    "name": "WeedCamp",
+    "baseName": "WeedCamp",
+    "version": "1.0.2",
+    "category": "Gangs & Crime",
+    "x": 2196.8,
+    "y": 5570.1,
+    "z": 54.1,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      },
+      {
+        "label": "Door Locks (weedcamp.lua)",
+        "href": "/mlos/doorlocks"
+      }
+    ]
+  },
+  {
+    "id": "yachts",
+    "resource": "cfx-gabz-yachts",
+    "name": "Yachts",
+    "baseName": "Yachts",
+    "version": "1.0.0",
+    "category": "Leisure & Housing",
+    "x": -2096.0,
+    "y": -1018.0,
+    "z": 8.9,
+    "notes": "",
+    "links": [
+      {
+        "label": "All MLOs",
+        "href": "/mlos/list"
+      }
+    ]
+  }
+]

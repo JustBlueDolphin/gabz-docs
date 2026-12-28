@@ -1,7 +1,12 @@
 # MLOs
 
-Our server runs the full **Gabz** map pack: 70 resources, including interiors, gang hoods, PDs, shops and banks.
+::: tip Get the Gabz Subscription
+Subscribe on the [Gabz Tebex Store](https://gabzv.com) for instant Keymaster access to all **70 MLO resources**, regular updates, and new releases.
+:::
 
+The full **Gabz** map pack includes 70 resources: interiors, gang hoods, PDs, shops, restaurants and banks.
+
+- [Interactive Map](./map) – browse all MLO locations visually on the Los Santos map
 - [Install & Update](./install) – first-time setup and how to update safely
 - [Common Issues](/issues/) – console errors, game crashes and pool fixes
 - [server.cfg Order](./server-cfg) – copy-paste `ensure` list in the right order

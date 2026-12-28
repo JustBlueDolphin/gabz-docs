@@ -2,7 +2,7 @@
 
 ## First install
 
-1. Download the maps from [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants).
+1. Subscribe via the [Gabz Subscription on Tebex](https://gabzv.com), then download the maps from [Keymaster → Asset grants](https://keymaster.fivem.net/asset-grants).
 2. Drop every `cfx-gabz-xxx` folder into `resources/[gabzmaps]`.
 3. Add the `ensure` lines to `server.cfg` (see [server.cfg Order](./server-cfg)).
 4. Clear the server cache (delete the `cache` folder).

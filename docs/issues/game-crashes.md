@@ -2,7 +2,7 @@
 outline: [2, 3]
 ---
 
-# 💥 Game Crashes
+# Game Crashes
 
 Crashes that close the **game** on the player's PC, usually while joining or loading in. If the error is in the server console instead, see [Server Errors](./server-errors).
 

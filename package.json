@@ -8,6 +8,10 @@
     "preview": "vitepress preview docs"
   },
   "devDependencies": {
+    "@types/leaflet": "^1.9.23",
     "vitepress": "^1.6.4"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
   }
 }

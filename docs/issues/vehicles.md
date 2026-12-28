@@ -2,7 +2,7 @@
 outline: [2, 3]
 ---
 
-# 🚗 Vehicle Issues
+# Vehicle Issues
 
 Common problems with the Gabz vehicle pack and how to fix them. For crashes while loading in, see [Game Crashes](./game-crashes).
 

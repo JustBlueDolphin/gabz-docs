@@ -1,4 +1,4 @@
-# 🛠️ Common Issues
+# Common Issues
 
 Find your problem below. Tip: press <kbd>Ctrl</kbd>+<kbd>K</kbd> and paste part of an error message to search every page.
 
